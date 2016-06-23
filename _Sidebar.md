@@ -2,7 +2,7 @@
 
 [Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
 
-[Tutorial 2: Emission and Update](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-2:-The-emission-event)
+[Tutorial 2: Emission and Update](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-2:-Emission-and-Update)
 
 **XML File**
 <ul>
