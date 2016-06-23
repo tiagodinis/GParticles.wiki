@@ -8,12 +8,14 @@ void update(){}
 ```
 
 Then, we reference it in "_Tutorial_2.xml_" alongside another file named "_updateMain.glsl_". This file is stored in the "_/templates_" folder and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our update function.
+
 ```xml
 <update>
     <file path="projects/Tutorial_2/update.glsl" />
     <file path="templates/updateMain.glsl" />
 </update>
 ```
+
 If we run this project we can see the only difference in regards to the [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) example is that our particles are stationary. Let's change this by decreasing the y component of every particle position with the following line:
 
 ```c++
@@ -26,9 +28,10 @@ void update()
 
 Here, we are accessing the particle positions buffer with gid, the current particle global invocation ID, and decreasing its y component by 1 * @deltaTime. deltaTime is a float variable that stores the elapsed time in milliseconds since the previous iteration and is used to guarantee frame independent data processing. In this case, we are decreasing the y component by 1 unit/second, so if 20 milliseconds have passed since the last iteration, we'll only decrease y by 0.02 at this point.
 
-The @ character is used in GParticles as a generic, easy way to reference instance resources. When loading a project and all its accompanying files, every @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag has "simple" as its value, `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required private resources.
+The @ character is used in GParticles as a generic, easy way to reference instance resources. When loading a project and all its accompanying files, every @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag has "simple" as its value, `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required instance resources.
 
-Now lets try and add some randomness to the particles movement. For this, we can use the "utilities.glsl" module that already provides us with the required functionality.
+Now lets try and add some randomness to the particles movement. For this, we can use the "_utilities.glsl_" module that already provides us with the required functionality.
+
 ```xml
 <update>
     <file path="modules/utilities.glsl" />
@@ -36,7 +39,9 @@ Now lets try and add some randomness to the particles movement. For this, we can
     <file path="templates/updateMain.glsl" />
 </update>
 ```
-Now, we can use the function randInRange, that, surprise, surprise, generates random floats in the given range, to alter every component of our particle positions. Let's alter the update function:
+
+The "_utilities.glsl_" module defines the function randInRange, that, surprise, surprise, generates random floats in the given range. We can use this to alter every component of our particle positions in our update function:
+
 ```c++
 void update()
 {
@@ -49,7 +54,8 @@ void update()
 ```
 **TODO: result gif**
 
-Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event we are going to use the "utilities.glsl" and "emission.glsl" helper modules and the default emission template file. Basically, the "emissionMain.glsl" template just checks if it is possible to create another particle, calling the emission() function if that is indeed the case.
+Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event we are going to use the "_utilities.glsl_" and "_emission.glsl_" modules, and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the emission function if that is indeed the case.
+
 ```xml
 <emission>
     <override type="atomic" name="emissionAttempts" value=0/>
@@ -60,9 +66,11 @@ Great! Now lets work with the emission event. This event operates in a very simi
     <file path="templates/emissionMain.glsl" />
 </emission>
 ```
-You can also see we also used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "emissionMain.glsl" requirement, that you must define everytime you use this template.
+
+You can also see we also used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "_emissionMain.glsl_" requirement that you must define everytime you use this template.
 
 On the emission function we create green particles that live for 5 seconds and have their positions stacked along the y axis:
+
 ```c++
 void emission()
 {
@@ -74,6 +82,7 @@ void emission()
 **TODO: result image**
 
 Nice. Finally, we apply some changes on the emission and update functions to make use of the functionality in the modules we just referenced on the emission tag.
+
 ```c++
 // emission.glsl
 void emission()
@@ -92,7 +101,7 @@ void update()
 ```
 **TODO: result gif**
 
-Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beginning of this tutorial were hiding this very same functionality. Good. We are ready for [Tutorial 3], where we explore how to render particles in ways different than boring points.
+Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beginning of this tutorial were hiding this very same functionality. Good. We are ready for **TODO: add link to tutorial** [Tutorial 3], where we explore how to render particles in ways different than boring points.
 
 ---
 **Exercises:**
