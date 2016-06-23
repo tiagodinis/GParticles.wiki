@@ -1,13 +1,13 @@
 In this tutorial, we'll explore the emission and update events, and see how they affect our particles behaviour.
 
-We start by creating a new copy of our "_/Tutorial_1_" folder in the same directory, naming it "_/Tutorial_2_". We also change the name of the project definition file to "_Tutorial_2.xml_". In this file, we'll keep every configuration from [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) apart from the the prefab attributes being used in the [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag) and [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag) tags. Instead, we are going to define event functions in files that will later be referenced on the corresponding event tags. These files use the glsl [syntax](http://wiki.lwjgl.org/wiki/GLSL_Tutorial:_Syntax), so I recommend you get a hold of a text editor that supports glsl syntax highlighting (such as [Sublime text](https://www.sublimetext.com/) or [Notepad++](https://notepad-plus-plus.org/)), if you don't already.
+We start by creating a new copy of our "_/Tutorial_1_" folder in the same directory, naming it "_/Tutorial_2_". We also change the name of the project definition file to "_Tutorial_2.xml_". In this file, we'll keep every configuration from [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) apart from the prefab attributes being used in the [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag) and [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag) tags. Instead, we are going to define event functions in files that will later be referenced on the corresponding event tags. These files use the glsl [syntax](http://wiki.lwjgl.org/wiki/GLSL_Tutorial:_Syntax), so I recommend you get a hold of a text editor that supports glsl syntax highlighting (such as [Sublime text](https://www.sublimetext.com/) or [Notepad++](https://notepad-plus-plus.org/)), if you don't already.
 
-Starting with the update event, we create a file named "update.glsl" with an empty update function.
+Starting with the update event, we create a file named "_update.glsl_" with an empty update function.
 ```c++
 void update(){}
 ```
 
-Then, we reference it in "_Tutorial_2.xml_" alongside another file named "updateMain.glsl". This file is stored in the "_/templates_" folder and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our update function.
+Then, we reference it in "_Tutorial_2.xml_" alongside another file named "_updateMain.glsl_". This file is stored in the "_/templates_" folder and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our update function.
 ```xml
 <update>
     <file path="projects/Tutorial_2/update.glsl" />
