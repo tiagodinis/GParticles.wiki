@@ -95,7 +95,7 @@ void update()
 Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beggining of this tutorial were hiding this very same functionality. Good. We are ready for [Tutorial 3], where we explore how to render particles in ways different than boring points.
 
 ---
-Exercises:
+**Exercises:**
 
 * Define an update function so that particles move away from the system origin while their lifetime is > 1 and, when that is no longer true, towards it; **TODO: SOLUTION**
 * Add a function to "emission.glsl" that can generate particle positions inside a box; **TODO: SOLUTION**
