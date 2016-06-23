@@ -2,7 +2,9 @@
 
 [Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
 
-<a href="https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-2:-Emission-and-Update">Tutorial 2: Emission and Update</a>
+[Tutorial 2: Emission and Update](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)
+
+[Tutorial 3: Render Event](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-3:-Render-Event)
 
 **XML File**
 <ul>
