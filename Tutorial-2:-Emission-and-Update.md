@@ -101,7 +101,7 @@ void update()
 ```
 **TODO: result gif**
 
-Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beginning of this tutorial were hiding this very same functionality. Good. We are ready for **TODO: add link to tutorial** [Tutorial 3], where we explore how to render particles in ways different than boring points.
+Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
 
 ---
 **Exercises:**
