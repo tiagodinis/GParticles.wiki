@@ -24,9 +24,9 @@ void update()
 ```
 **TODO: result gif**
 
-Here, we are accessing the particle positions buffer with gid, the current particle global invocation ID, and decreasing its y component by 1 * @deltaTime. deltaTime is a float variable that stores the elapsed time in milliseconds since the previous iteration and is used to guarantee frame independent data processing. In this case we are decreasing the y component by 1 unit/second, so if 20 milliseconds have passed since the last iteration, we'll only decrease y by 0.02.
+Here, we are accessing the particle positions buffer with gid, the current particle global invocation ID, and decreasing its y component by 1 * @deltaTime. deltaTime is a float variable that stores the elapsed time in milliseconds since the previous iteration and is used to guarantee frame independent data processing. In this case, we are decreasing the y component by 1 unit/second, so if 20 milliseconds have passed since the last iteration, we'll only decrease y by 0.02 at this point.
 
-The @ character is used in GParticles as a generic, easy way to reference private resources. When loading a project and all its accompanying files, any instance of @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag is "simple", `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required private resources.
+The @ character is used in GParticles as a generic, easy way to reference instance resources. When loading a project and all its accompanying files, every @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag has "simple" as its value, `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required private resources.
 
 Now lets try and add some randomness to the particles movement. For this, we can use the "utilities.glsl" module that already provides us with the required functionality.
 ```xml
@@ -49,7 +49,7 @@ void update()
 ```
 **TODO: result gif**
 
-Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but is commonly used to initialize particle data values. For this event we are going to use the "utilities.glsl" and "emission.glsl" helper modules and the default emission template file. Basically, the "emissionMain.glsl" template just checks if it is possible to create another particle, calling the emission() function if that is indeed the case.
+Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event we are going to use the "utilities.glsl" and "emission.glsl" helper modules and the default emission template file. Basically, the "emissionMain.glsl" template just checks if it is possible to create another particle, calling the emission() function if that is indeed the case.
 ```xml
 <emission>
     <override type="atomic" name="emissionAttempts" value=0/>
@@ -62,7 +62,7 @@ Great! Now lets work with the emission event. This event operates in a very simi
 ```
 You can also see we also used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "emissionMain.glsl" requirement, that you must define everytime you use this template.
 
-On the emission function we create green particles that live for 5 seconds and have their positions stacked along along the y axis:
+On the emission function we create green particles that live for 5 seconds and have their positions stacked along the y axis:
 ```c++
 void emission()
 {
@@ -92,7 +92,7 @@ void update()
 ```
 **TODO: result gif**
 
-Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beggining of this tutorial were hiding this very same functionality. Good. We are ready for [Tutorial 3], where we explore how to render particles in ways different than boring points.
+Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beginning of this tutorial were hiding this very same functionality. Good. We are ready for [Tutorial 3], where we explore how to render particles in ways different than boring points.
 
 ---
 **Exercises:**
