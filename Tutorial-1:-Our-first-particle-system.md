@@ -20,7 +20,7 @@ The next step is defining the particle system itself. We add a [psystem](https:/
 	</psystem>
 ```
 
-It is important to note that both of these work as containers for other project configurations and allow the use of a [prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute). Starting with the properties, we add the [position](https://github.com/tiagoddinis/ParticleSystem/wiki/position-tag), [rotation](https://github.com/tiagoddinis/ParticleSystem/wiki/rotation-tag), [scale](https://github.com/tiagoddinis/ParticleSystem/wiki/scale-tag) and [lifetime](https://github.com/tiagoddinis/ParticleSystem/wiki/lifetime-tag) tags. To increase the maximum number of particles in our system ("_prefabs/resources.xml_" sets it to 10), we'll use an [override](https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag) tag and change the value of the uniform maxParticles to 500.
+It is important to note that both of these work as containers for other project configurations and allow the use of a [prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute). Starting with the properties, we add the [position](https://github.com/tiagoddinis/ParticleSystem/wiki/position-tag), [rotation](https://github.com/tiagoddinis/ParticleSystem/wiki/rotation-tag), [scale](https://github.com/tiagoddinis/ParticleSystem/wiki/scale-tag) and [lifetime](https://github.com/tiagoddinis/ParticleSystem/wiki/lifetime-tag) tags. To increase the maximum number of particles in our system ("_defaultResources.xml_" sets it to 10), we'll use an [override](https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag) tag and change the value of the uniform maxParticles to 500.
 
 ```xml
 		<properties>
