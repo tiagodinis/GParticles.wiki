@@ -1,8 +1,8 @@
 **Tutorials**
 
-[Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
+* [Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
 
-<a href="https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-2:-Emission-and-Update">Tutorial 2: Emission and Update</a>
+* <a href="https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-2:-Emission-and-Update">Tutorial 2: Emission and Update</a>
 
 **XML File**
 <ul>
