@@ -70,4 +70,4 @@ If, however, you were unable to get the same result, be sure to take a look at t
 **Exercises:**
 
 * Try creating a prefab for your particle system properties (check [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute) page if you haven't already); **TODO: Solution link**
-* After exploring the properties XML documentation, can you alter the current particle system so that it dies after 10 seconds? Play around with the properties and override tags;  **TODO: Solution link**
+* After exploring the properties XML documentation, can you alter the current particle system so that it dies after 10 seconds?  **TODO: Solution link**
