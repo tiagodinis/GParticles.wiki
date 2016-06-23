@@ -64,7 +64,7 @@ while(!quit)
 **TODO: Result gif**
 
 There you go, [easy like sunday morning](https://www.youtube.com/watch?v=dQiZ-ElseyM&feature=youtu.be&t=2m02s).
-If, however, you were unable to get the same result, be sure to take a look at the final xml file [here](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1-Final-Shader).
+If, however, you were unable to get the same result, be sure to take a look at the final xml file [here](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1-Final-XML-File).
 
 ---
 **Exercises:**
