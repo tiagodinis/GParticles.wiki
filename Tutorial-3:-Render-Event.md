@@ -34,9 +34,7 @@ void main()
 
 **TODO: result gif**
 
-So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project.
-
-And so, it is time for the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag debut. This tag indicates the particle system rendertype, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
+So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project. And so, it is time for the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag debut. This tag indicates the particle system rendertype, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
 
 We'll start with the "model" rendertype and draw our particles as spheres.
 
@@ -49,7 +47,7 @@ We'll start with the "model" rendertype and draw our particles as spheres.
 </render>
 ```
 
-Because we are using this rendertype, our shader gains access to 3 new resources regarding the model every model vertex: modelPosition, modelNormal and texCoord **TODO: add link to header generation**. If we want to draw a particle as a model at a certain location we'll need to take into account every model vertex vertexPosition and offset it with the particle position.
+Because we are using this [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag), after the header generation **TODO: add link to header generation**, our shader gains access to 3 new resources relative to every model vertex: vertexPosition, vertexNormal and texCoord. The names are pretty self-explanatory. If we want to draw a model on every instance of a particle we'll need to take into account every model vertex vertexPosition and offset it with the particle's own position, like so:
 
 ```c++
 void main()
