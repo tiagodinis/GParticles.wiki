@@ -58,18 +58,9 @@
         <ul>
           <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag">override</a></li>
           <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/rendertype-tag">rendertype</a></li>
-          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/vertexShader-tag">vertexShader</a></li>
-          <ul>
-            <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/file-tag">file</a></li>
-          </ul>
-          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/geometryShader-tag">geometryShader</a></li>
-          <ul>
-            <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/file-tag">file</a></li>
-          </ul>
-          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/fragmentShader-tag">fragmentShader</a></li>
-          <ul>
-            <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/file-tag">file</a></li>
-          </ul>
+          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/vertfile-tag">vertexShader</a></li>
+          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/geomfile-tag">geometryShader</a></li>
+          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/fragfile-tag">fragmentShader</a></li>
         </ul>
       </ul>
     </ul>
