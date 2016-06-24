@@ -8,8 +8,8 @@ Alright. Since we'll need a vertex and fragment shader, we add a [vertfile]() an
 
 ```xml
 <render>
-	<vertfile path="projects/Tutorial_3/render.vert" />
-	<fragfile path="projects/Tutorial_3/render.frag"/>
+	<vertfile path="projects/Tutorial_3/point.vert" />
+	<fragfile path="projects/Tutorial_3/colorFrag.frag"/>
 </render>
 ```
 
@@ -31,9 +31,9 @@ void main()
 }
 ```
 
-We declare a vec4 variable, fragColor, in the fragment shader so its value, which represents the pixel color, is drawn on our screen. Yet, there is no obligation to draw anything, we could pass any data to one of our resource buffers or into a framebuffer.
+We declare a vec4 variable, fragColor, in the fragment shader so its value, which represents the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything, we could pass any data to one of our resource buffers or into a framebuffer.
 
-We just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on with the project when we run it. Craving for more, we'll explore the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag. This tag indicates the particles rendertype, which has a large impact on how they are represented on screen. The rendertype can be "point", "billboard" and "model", and if we do not use this tag, it defaults to "point". Also, the "billboard" and "model" rendertypes require an asset, image or 3d primitve, respectively, referenced through a file path.
+We just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going if we run the project. Craving for more, we'll explore the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag. This tag indicates the particles rendertype, which has a large impact on how they are represented on screen. The rendertype can be "point", "billboard" and "model", and if we do not use this tag, it defaults to "point". Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
 
 We'll start with the "model" rendertype and draw our particles as spheres.
 
@@ -41,8 +41,8 @@ We'll start with the "model" rendertype and draw our particles as spheres.
 <render>
 	<rendertype type="model" path="assets/models/sphere/sphere.obj"/>
 
-	<vertfile path="projects/Tutorial_3/point.vert" />
-	<fragfile path="projects/Tutorial_3/point.frag" />
+	<vertfile path="projects/Tutorial_3/model.vert" />
+	<fragfile path="projects/Tutorial_3/colorRender.frag" />
 </render>
 ```
 
@@ -62,10 +62,20 @@ Let's also change the maxParticles uniform override to 2, so we can see what's g
 ```xml
 <override type="uniform" name="maxParticles" value=2 />
 ```
+**TODO: result gif**
+
+What a sight. Now lets try the billboard rendertype. **TODO: talk about the beauty of billboards**.
+We are going to use our particle position information and, with the help of a geometry shader, generate a quad. Geometry shaders allow us to process and generate 3D primitives**TODO:add link**. Tipically billboards always face the camera, but we can change that if we so desire.
+
+```xml
+
+```
+
+Template very specific to billboards. The good thing about GParticles is that you can change this if you want, create your own templates.
 
 
 
 ---
 **Exercises:**
 
-* Starting from our model rendertype example with two spheres, create a particle system where they move in circles around the origin, changing colors after a full circle. Also try to improve our balls looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
+* Starting from our model rendertype example with two spheres, create a particle system where they move in circles around the origin, changing colors after a full circle. Also try to improve our sphere particle looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
