@@ -4,7 +4,7 @@ As always, we make a copy of the previous [tutorial](https://github.com/tiagoddi
 * [lighthouse3D - OpenGL pipeline and shader tutorials](http://www.lighthouse3d.com/tutorials/glsl-tutorial/)
 * [Learn OpenGL - Getting Started tutorials](http://learnopengl.com/#!Getting-started/Hello-Triangle)
 
-Alright, moving on. Since we'll need a vertex and fragment shader, we add a [vertfile]() and [fragfile]() tags.
+Alright. Since we'll need a vertex and fragment shader, we add a [vertfile]() and [fragfile]() tags.
 
 ```xml
 <render>
