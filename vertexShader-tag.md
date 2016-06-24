@@ -1,14 +1,11 @@
-**Description:** Tag that holds the file tags that correspond to the vertexShader of the render event.
+**Description:** Tag that references a file that belongs to a vertex shader of the render event.
 
 **Parent tag:** [render](https://github.com/tiagoddinis/ParticleSystem/wiki/render-tag)
 
-**Child tags:** [file](https://github.com/tiagoddinis/ParticleSystem/wiki/file-tag)
+**Child tags:** none
 
 **Example:**
 
 ```xml
-<vertexShader>
-  <file ... />
-    ...
-</vertexShader>
+<vertfile path="projects/example/myVert.vert" />
 ```
