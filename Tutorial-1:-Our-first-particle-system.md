@@ -45,17 +45,16 @@ Because working with events is a bit out of scope for this tutorial, we'll just 
 		</events>
 ```
 
-All that is left for us to do now is declaring a GP_Manager object, that will hold our psystems, and load our project. Then, in our application main loop, we call the processParticles function to perform one iteration of particle data processing, passing in the view matrix.
+All that is left for us to do now is loading our project particle systems into the GPARTICLES singleton. Then, to perform one iteration of particle data processing, we call the processParticles function in our application main loop, passing in a view matrix if we wish to navigate the 3D scene.
 
 ```c++
-GP_Manager gpManager;
-GP_Loader::loadProject("projects/Tutorial_1/Tutorial_1.xml", gpManager.pSystems);
+GPARTICLES.loadProject("projects/Tutorial_1/Tutorial_1.xml");
 
 while(!quit)
 {
     ...
 
-    gpManager.processParticles(myCamera.getViewMatrix());
+    GPARTICLES.processParticles(myCamera.getViewMatrix());
 
     ...
 }
