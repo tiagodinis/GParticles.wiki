@@ -13,7 +13,7 @@ Alright. Since we'll need a vertex and fragment shader, we add the [vertfile](ht
 </render>
 ```
 
-Then we create the corresponding files holding our functions. In the fragment shader we declare a vec4 variable (fragColor), so its value, representing the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything, and if we wanted to, we could pass any data to one of our resource buffers or into a framebuffer.
+Then we create the corresponding files holding our functions. In the fragment shader we declare a vec4 variable (fragColor), so its value, representing the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything. Instead, we could just pass data to one of our resource buffers or to a framebuffer we had defined.
 
 ```c++
 // point.vert
