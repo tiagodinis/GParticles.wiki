@@ -4,7 +4,7 @@ As always, we make a copy of the previous [tutorial](https://github.com/tiagoddi
 * [lighthouse3D - OpenGL pipeline and shader tutorials](http://www.lighthouse3d.com/tutorials/glsl-tutorial/)
 * [Learn OpenGL - Getting Started tutorials](http://learnopengl.com/#!Getting-started/Hello-Triangle)
 
-Alright. Since we'll need a vertex and fragment shader, we add a [vertfile](https://github.com/tiagoddinis/GParticles/wiki/vertfile-tag) and [fragfile](https://github.com/tiagoddinis/GParticles/wiki/fragfile-tag) tags.
+Alright. Since we'll need a vertex and fragment shader, we add the [vertfile](https://github.com/tiagoddinis/GParticles/wiki/vertfile-tag) and [fragfile](https://github.com/tiagoddinis/GParticles/wiki/fragfile-tag) tags.
 
 ```xml
 <render>
@@ -13,7 +13,8 @@ Alright. Since we'll need a vertex and fragment shader, we add a [vertfile](http
 </render>
 ```
 
-Then we create the corresponding shader files:
+Then we create the corresponding files holding our functions. In the fragment shader we declare a vec4 variable (fragColor), so its value, representing the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything, and if we wanted to, we could pass any data to one of our resource buffers or into a framebuffer.
+
 ```c++
 // point.vert
 void main()
@@ -31,7 +32,7 @@ void main()
 }
 ```
 
-We declare a vec4 variable, fragColor, in the fragment shader so its value, which represents the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything, we could pass any data to one of our resource buffers or into a framebuffer.
+
 
 We just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going if we run the project. Craving for more, we'll explore the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag. This tag indicates the particles rendertype, which has a large impact on how they are represented on screen. The rendertype can be "point", "billboard" and "model", and if we do not use this tag, it defaults to "point". Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
 
