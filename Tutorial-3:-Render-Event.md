@@ -18,9 +18,8 @@ Then we create the corresponding shader files:
 // point.vert
 void main()
 {
-	@lifetimesV = @lifetimes;
 	@colorsV = @colors;
-	gl_Position = projection * view * model * vec4(@positions.xyz, 1);
+	gl_Position = projection * view * model * @positions;
 }
 
 // point.frag
@@ -34,7 +33,7 @@ void main()
 
 We declare a vec4 variable, fragColor, in the fragment shader so its value, which represents the pixel color, is drawn on our screen. Yet, there is no obligation to draw anything, we could pass any data to one of our resource buffers or into a framebuffer.
 
-We just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on with the project when we run it. Craving for more, we'll explore the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag). This tag indicates the particles rendertype, which has a large impact on how they are represented on screen. The rendertype can be "point", "billboard" and "model", and if we do not use this tag, it defaults to "point". Also, the "billboard" and "model" rendertypes require an asset (image or 3d primitive) referenced through a file path.
+We just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on with the project when we run it. Craving for more, we'll explore the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag. This tag indicates the particles rendertype, which has a large impact on how they are represented on screen. The rendertype can be "point", "billboard" and "model", and if we do not use this tag, it defaults to "point". Also, the "billboard" and "model" rendertypes require an asset, image or 3d primitve, respectively, referenced through a file path.
 
 We'll start with the "model" rendertype and draw our particles as spheres.
 
@@ -47,4 +46,26 @@ We'll start with the "model" rendertype and draw our particles as spheres.
 </render>
 ```
 
-Also realize that, besides the default resources, we are not using any other prefab. Yay, we are in control!
+Because we are using this rendertype, our shader gains access to 3 new resources regarding the model every model vertex: modelPosition, modelNormal and texCoord **TODO: add link to header generation**. If we want to draw a particle as a model at a certain location we'll need to take into account every model vertex vertexPosition and offset it with the particle position.
+
+```c++
+void main()
+{
+	@colorsV = @colors;
+	vec4 surfacePointPos = vec4(vertexPosition,1) + @positions;
+	gl_Position = projection * view * model * surfacePointPos;
+}
+```
+
+Let's also change the maxParticles uniform override to 2, so we can see what's going on and have 2 two nice balls moving around.
+
+```xml
+<override type="uniform" name="maxParticles" value=2 />
+```
+
+
+
+---
+**Exercises:**
+
+* Starting from our model rendertype example with two spheres, create a particle system where they move in circles around the origin, changing colors after a full circle. Also try to improve our balls looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
