@@ -7,13 +7,13 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 **Example 1:** Using the prefab attribute
 ```xml
 >> myProject.xml
-     <render prefab="prefabs/render/simpleRenderPrefab.xml" />
+	<render prefab="prefabs/render/simpleRenderPrefab.xml" />
 
 >> simpleRenderPrefab.xml
-     <prefab>
-       <rendertype type="point" />
-       
-       <vertexShader>
+<prefab>
+	<rendertype type="point" />
+
+	<vertexShader>
          <file path="prefabs/simplePoint.vert" />
        </vertexShader>
        <fragmentShader>
