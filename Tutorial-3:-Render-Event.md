@@ -13,7 +13,7 @@ Alright. Since we'll need a vertex and fragment shader, we add the [vertfile](ht
 </render>
 ```
 
-Then we create the corresponding files holding our functions. In the fragment shader we declare a vec4 variable (fragColor), so its value, representing the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything. Instead, we could just pass data to one of our resource buffers or to a framebuffer we had defined.
+Then we create the corresponding files holding our functions. In the fragment shader we declare a vec4 variable (fragColor), so its value, representing the pixel color, is drawn to our screen. Yet, there is no obligation to draw anything. Instead, we could just pass data to one of our resource buffers or into a framebuffer we had defined.
 
 ```c++
 // point.vert
@@ -32,9 +32,11 @@ void main()
 }
 ```
 
+**TODO: result gif**
 
+So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project.
 
-We just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going if we run the project. Craving for more, we'll explore the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag. This tag indicates the particles rendertype, which has a large impact on how they are represented on screen. The rendertype can be "point", "billboard" and "model", and if we do not use this tag, it defaults to "point". Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
+And so, it is time for the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag debut. This tag indicates the particle system rendertype, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
 
 We'll start with the "model" rendertype and draw our particles as spheres.
 
