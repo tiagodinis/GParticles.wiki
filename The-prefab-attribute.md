@@ -7,9 +7,9 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 **Example 1:** Using the prefab attribute
 ```xml
 >> myProject.xml
-     <render prefab='prefabs/simplePointRender.xml' />
+     <render prefab="prefabs/render/simpleRenderPrefab.xml" />
 
->> simplePointRender.xml
+>> simpleRenderPrefab.xml
      <prefab>
        <rendertype type="point" />
        
@@ -25,13 +25,13 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 
 ```xml
 >> myProject.xml
-     <render prefab='prefabs/simplePointRender.xml' >
+     <render prefab="prefabs/render/simpleRenderPrefab.xml" />
        <fragmentShader>
          <file path="shaders/customPoint.frag"/>
        </fragmentShader>
      </render>
 
->> simplePointRender.xml
+>> simpleRenderPrefab.xml
      <prefab>
        <rendertype type="point" />
        
