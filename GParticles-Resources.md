@@ -11,7 +11,7 @@ An [instance] resource should be present in every particle system of the project
 
 A [global] resource does not belong to a particular system, and can be accessed by all of them.
 
-Below is the resource configuration file used in every GParticles tutorial, located in the "_prefabs/resources/" folder, and a good example of how everything just described comes together:
+Below is the resource configuration file used in every GParticles tutorial, located in the "_prefabs/resources/_" folder, and a good example of how everything just described comes together:
 
 ```xml
 <resources>
@@ -42,8 +42,10 @@ Below is the resource configuration file used in every GParticles tutorial, loca
 </resources>
 ```
 
-Obviously this can be changed
-GParticles requires maxParticles. for modules amd templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)), but nothing will nreak as long as you have a maxParticles. EXPLAIN WHY: instance resource initialization. Do not be afraid to create prefabs with, as long as
+None of the above resources is required by a GParticles project, with the exception of the maxParticles uniform. This resource is used to set the size of every [instance] buffer, ensuring there is no chanceHowever, some of this
+
+
+Some modules and templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)) may require some resources, but nothing will nreak as long as you have a maxParticles. EXPLAIN WHY: instance resource initialization. Do not be afraid to create prefabs with, as long as
 
 ### Changing data on the application side
  **TODO: tutorial 4 should have an example of this and reference this section**
