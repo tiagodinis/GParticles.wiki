@@ -92,7 +92,7 @@ In GParticles we use the particle position information to create our billboard q
 </render>
 ```
 
-As you can see, we are using two modules ("_billboard.glsl_" has "_utilities.glsl_" dependencies) and a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particle positions to camera space. So, we define the "_billboard.vert_" file as:
+As you can see, we are using two modules ("_billboard.glsl_" has "_utilities.glsl_" dependencies) and a billboard template. This template is very specific to billboard generation, receiving as input an array with four vec4 elements, from a user defined `transform` function. Each array element holds the camera space position coordinates of a billboard quad vertex. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particle positions to camera space. So, we define the "_billboard.vert_" file as:
 
 ```c++
 void main()
