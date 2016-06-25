@@ -34,7 +34,7 @@ void main()
 
 **TODO: result gif**
 
-So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project. And so, it is time for the render event [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag debut. This tag indicates the particle system rendertype, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
+So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project. And so, it is time for the [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag to make its debut. This tag indicates the particle system rendertype, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
 
 We'll start with the "model" rendertype and draw our particles as spheres.
 
