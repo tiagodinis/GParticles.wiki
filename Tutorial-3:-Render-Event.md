@@ -34,7 +34,7 @@ void main()
 
 **TODO: result gif**
 
-So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project. And so, it is time for the [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag to make its debut.
+So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project. And so, it is time for another tag to make its debut.
 
 The [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag indicates the particle system render type, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
 
@@ -67,7 +67,11 @@ Let's also change the maxParticles uniform override to 2, so we can see what's g
 ```
 **TODO: result gif**
 
-What a sight. Now let's try the billboard rendertype. **TODO: talk about the beauty of billboards**. In GParticles we use the particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives. In "_Tutorial_3.xml_" we use the following setup:
+What a sight.
+
+Now let's try the billboard rendertype. **TODO: talk about the beauty of billboards**.
+
+In GParticles we use the particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives. In "_Tutorial_3.xml_" we use the following setup:
 
 ```xml
 <render>
@@ -82,9 +86,7 @@ What a sight. Now let's try the billboard rendertype. **TODO: talk about the bea
 </render>
 ```
 
-
-
-As you can see, we are also using a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particles positions to camera space. So, we define the "_billboard.vert_" file as:
+As you can see, we are using to useful modules and a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particles positions to camera space. So, we define the "_billboard.vert_" file as:
 
 ```c++
 void main()
