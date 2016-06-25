@@ -102,7 +102,7 @@ void main()
 }
 ```
 
-We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned transform function, calling the "_billboard.glsl_" module getQuad function. Particle color data is passed through, so that it reaches the fragment shader.
+We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned `transform` function, calling the "_billboard.glsl_" module `getQuad` function. Particle color data is passed through, so that it reaches the fragment shader.
 
 ```c++
 vec4[4] transform()
@@ -117,7 +117,7 @@ We could easily change modify our quads with the "_billboard.glsl_" module we in
 
 It should also be noted that geometry shaders in GParticles are not limited to this small use case; you can use them as you wish, create your own templates and wacky effects.
 
-All that is left for us to do is changing the fragfile, so that it maps the image we indicated with the billboard vertices. The final color can be altered if we want.
+All that is left for us to do is changing the fragfile, so that it maps the image we indicated with the billboard vertices. We'll also change the final image color.
 
 ```c++
 uniform sampler2D particleTexture;
