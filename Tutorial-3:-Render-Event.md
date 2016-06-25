@@ -58,7 +58,7 @@ void main()
 }
 ```
 
-Let's also change the maxParticles uniform override to 2, so we can see what's going on and have two nice balls moving around:
+Let's also change the maxParticles uniform override to 2, so we can see what's going on and have two nice balls moving around :laughing:
 
 ```xml
 <override type="uniform" name="maxParticles" value=2 />
