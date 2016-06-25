@@ -42,17 +42,15 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 
 -----------------------------------------------------------------------------------
 >> defaultResources.xml
-<prefab>
-	<resources>
-		<private>
-			...
-			<uniform name="maxParticles" type="float" value=10 />
-			...
-		</private>
+<resources>
+	<private>
+		...
+		<uniform name="maxParticles" type="float" value=10 />
+		...
+	</private>
 
-		<global>
-			<atomic name="randomCounter" />
-		</global>
-	</resources>
-</prefab>
+	<global>
+		<atomic name="randomCounter" />
+	</global>
+</resources>
 ```
