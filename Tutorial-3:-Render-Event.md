@@ -47,7 +47,7 @@ We'll start with the "model" rendertype and draw our particles as spheres.
 </render>
 ```
 
-Because we are using this [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag), after the header generation **TODO: add link to header generation**, our shader gains access to 3 new resources relative to every model vertex: vertexPosition, vertexNormal and texCoord. The names are pretty self-explanatory. If we want to draw a model on every instance of a particle we'll need to take into account every model vertex vertexPosition and offset it with the particle's own position, like so:
+Because we are using this [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag), after the header generation **TODO: add link to header generation, should talk about variable name change in render event**, our shader gains access to 3 new resources relative to every model vertex: vertexPosition, vertexNormal and texCoord. The names are pretty self-explanatory. If we want to draw a model on every instance of a particle we'll need to take into account every model vertex vertexPosition and offset it with the particle's own position, like so:
 
 ```c++
 void main()
@@ -58,18 +58,45 @@ void main()
 }
 ```
 
-Let's also change the maxParticles uniform override to 2, so we can see what's going on and have 2 two nice balls moving around.
+Let's also change the maxParticles uniform override to 2, so we can see what's going on and have two nice balls moving around:
 
 ```xml
 <override type="uniform" name="maxParticles" value=2 />
 ```
 **TODO: result gif**
 
-What a sight. Now lets try the billboard rendertype. **TODO: talk about the beauty of billboards**.
-We are going to use our particle position information and, with the help of a geometry shader, generate a quad. Geometry shaders allow us to process and generate 3D primitives**TODO:add link**. Tipically billboards always face the camera, but we can change that if we so desire.
+What a sight. Now let's try the billboard rendertype. **TODO: talk about the beauty of billboards**. In GParticles we use a particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives.
 
 ```xml
+<render>
+	<rendertype type="billboard" path="assets/images/snow.png" />
 
+	<vertfile path="projects/Tutorial_3/billboard.vert" />
+	<geomfile path="modules/utilities.glsl" />
+	<geomfile path="modules/billboard.glsl" />
+	<geomfile path="projects/Tutorial_3/billboard.geom" />
+	<geomfile path="templates/billboardMain.glsl" />
+	<fragfile path="projects/Tutorial_3/billboardColor.frag" />
+</render>
+```
+
+We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. We could easily change this with the "_billboard.glsl_" module we included, which gives us plenty of functions to manipulate billboards (for example, changing their orientation or stretching them taking into account their velocity vector).
+
+```c++
+// billboard.vert
+void main()
+{
+	@colorsV = @colors;
+	gl_Position = view * model * @positions;
+}
+
+// billboard.geom
+vec4[4] transform()
+{
+    @colorsG = @colorsV[0];
+
+    return  getQuad(0.3, 0.3);
+}
 ```
 
 Template very specific to billboards. The good thing about GParticles is that you can change this if you want, create your own templates.
