@@ -133,10 +133,11 @@ void main()
 
 **TODO: result gif**
 
-Et voilàt. If you've been keeping up to this point, congratulations! With a bit of creativity you are now able to design alot of different particle systems. It ain't all over though, see the next **TODO: add link** tutorial to learn how you can make particles interact with the world!
-
+Et voilàt, a billboard particle system. If you've been keeping up to this point, congratulations! With a bit of creativity you are now able to design alot of different particle systems. It ain't all over though, see the next **TODO: add link** tutorial to learn how you can make particles interact with the world!
 
 ---
 **Exercises:**
 
 * Starting from our model rendertype example, create a particle system where both spheres move in circles around the origin, changing colors after a full circle. Also try to improve the particle looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
+* Find a way to make the billboard particle system rotate around itself. Experiment with the "_billboard.glsl_" functions and see if you can make them look better in regards to the particle system movement.
+* How about choosing one particle to have a different color and propagate that color to other particles in close proximity?
