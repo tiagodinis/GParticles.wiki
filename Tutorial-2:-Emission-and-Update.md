@@ -2,12 +2,12 @@ In this tutorial, we'll explore the emission and update events, and see how they
 
 We start by creating a new copy of our "_/Tutorial_1_" folder in the same directory, naming it "_/Tutorial_2_". We also change the name of the project definition file to "_Tutorial_2.xml_". In this file, we'll keep every configuration from [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) apart from the prefab attributes being used in the [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag) and [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag) tags. Instead, we are going to define event functions in files that will later be referenced on the corresponding event tags. These files use the glsl [syntax](http://wiki.lwjgl.org/wiki/GLSL_Tutorial:_Syntax), so I recommend you get a hold of a text editor that supports glsl syntax highlighting (such as [Sublime text](https://www.sublimetext.com/) or [Notepad++](https://notepad-plus-plus.org/)), if you don't already.
 
-Starting with the update event, we create a file named "_update.glsl_" with an empty update function.
+Starting with the update event, we create a file named "_update.glsl_" with an empty `update` function.
 ```c++
 void update(){}
 ```
 
-Then, we reference it in "_Tutorial_2.xml_" alongside another file named "_updateMain.glsl_". This file is stored in the "_/templates_" folder and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our update function.
+Then, we reference it in "_Tutorial_2.xml_" alongside another file named "_updateMain.glsl_". This file is stored in the "_/templates_" folder and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our `update` function.
 
 ```xml
 <update>
@@ -40,7 +40,7 @@ Now lets try and add some randomness to the particles movement. For this, we can
 </update>
 ```
 
-The "_utilities.glsl_" module defines the function randInRange, that, surprise, surprise, generates random floats in the given range. We can use this to alter every component of our particle positions in our update function:
+The "_utilities.glsl_" module defines the function `randInRange`, that, surprise, surpr~ise, generates random floats in the given range. We can use this to alter every component of our particle positions in `update`:
 
 ```c++
 void update()
@@ -54,7 +54,7 @@ void update()
 ```
 **TODO: result gif**
 
-Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event we are going to use the "_utilities.glsl_" and "_emission.glsl_" modules, and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the emission function if that is indeed the case.
+Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event we are going to use the "_utilities.glsl_" and "_emission.glsl_" modules, and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
 
 ```xml
 <emission>
@@ -69,7 +69,7 @@ Great! Now lets work with the emission event. This event operates in a very simi
 
 You can also see we also used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "_emissionMain.glsl_" requirement that you must define everytime you use this template.
 
-On the emission function we create green particles that live for 5 seconds and have their positions stacked along the y axis:
+On the `emission` function we create green particles that live for 5 seconds and have their positions stacked along the y axis:
 
 ```c++
 void emission()
@@ -81,7 +81,7 @@ void emission()
 ```
 **TODO: result image**
 
-Nice. Finally, we apply some changes on the emission and update functions to make use of the functionality in the modules we just referenced on the emission tag.
+Nice. Finally, we apply some changes on the `emission` and `update` functions to make use of the functionality in the modules we just referenced on the emission tag.
 
 ```c++
 // emission.glsl
