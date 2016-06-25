@@ -1,5 +1,7 @@
 [Resources](https://github.com/tiagoddinis/GParticles/wiki/Resources)
 
+[The prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute)
+
 **Tutorials**
 
 [Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
@@ -10,7 +12,6 @@
 
 **XML File**
 <ul>
-<li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute">The prefab attribute</a></li>
   <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/project-tag">project</a></li>
   <ul>
     <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag">resources</a></li>
