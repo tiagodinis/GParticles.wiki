@@ -40,7 +40,7 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 	</global>
 </resources>
 
---------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------
 >> defaultResources.xml
 <prefab>
 	<resources>
