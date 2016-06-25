@@ -1,15 +1,17 @@
 A particle system can be viewed as a large collection of data that is processed following certain rules. In GParticles, this data can be stored in 3 different types of resources:
 * **Buffers** - Buffers are fixed size arrays of a certain element type. Their main use case is the representation of one property of the system particles (e.g., their lifetimes or velocity), each buffer index refering to a different particle. Buffers are also commonly used as a way to communicate between different particle systems;
-* **Atomics** - Atomics are unsigned integer hardware counters that can only be incremented, decremented and have its value read. Although their functionality is limited, atomics are very useful on such a parallel environment as the GPU is. We can use atomics to count processing iterations, alive particles or keep track of a buffer index, assuming its data is tightly packed.
-* **Uniforms** - Uniforms work as global variables on the programs that process particle data, immutable during the execution of one of such programs.
+
+* **Atomics** - Atomics are unsigned integer hardware counters that can only be incremented, decremented and have its value read. Although their functionality is limited, atomics are very useful on such a parallel environment as the GPU is. We can use atomics to count processing iterations, alive particles or keep track of a buffer index, assuming its data is tightly packed;
+
+* **Uniforms** - Uniforms work as global variables on the programs that process particle data, immutable during the execution of one of such programs;
 
 To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how they should be loaded.
 
-An [instance] resource should have be present in every particle system of the project. For example, if we define an instance buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding particle system.
+An [instance] resource should be present in every particle system of the project. For example, if we define an instance buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding particle system.
 
 A [global] resource does not belong to a particular system, and can be accessed by all of them.
 
-Below is the resource configuration used in every GParticles tutorial, stored inside the "_prefabs/defaultResources.xml_" file:
+Below is the resource configuration file used in every GParticles tutorial, located in the "_prefabs/resources/" folder, and a good example of how everything just described comes together:
 
 ```xml
 <resources>
@@ -45,10 +47,3 @@ GParticles requires maxParticles. for modules amd templates (introduced in [Tuto
 
 ### Changing data on the application side
  **TODO: tutorial 4 should have an example of this and reference this section**
-
-### 
-
-
-
-
-
