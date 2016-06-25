@@ -9,7 +9,7 @@ An [instance] resource should have be present in every particle system of the pr
 
 A [global] resource does not belong to a particular system, and can be accessed by all of them.
 
-Below is the resource configuration used in every GParticles tutorial, stored inside the "_prefabs/defaultResources.xml_" file,
+Below is the resource configuration used in every GParticles tutorial, stored inside the "_prefabs/defaultResources.xml_" file:
 
 ```xml
 <resources>
@@ -40,6 +40,7 @@ Below is the resource configuration used in every GParticles tutorial, stored in
 </resources>
 ```
 
+Obviously this can be changed
 GParticles requires maxParticles. for modules amd templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)), but nothing will nreak as long as you have a maxParticles. EXPLAIN WHY: instance resource initialization. Do not be afraid to create prefabs with, as long as
 
 ### Changing data on the application side
