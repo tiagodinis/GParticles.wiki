@@ -13,7 +13,7 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 
 <emission prefab="prefabs/emission/simpleEmissionPrefab.xml" />
 
-------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------
 >> simpleEmissionPrefab.xml
 
 <emission iterationStep=100>
