@@ -86,7 +86,7 @@ In GParticles we use the particle position information to create our billboard q
 </render>
 ```
 
-As you can see, we are using to useful modules and a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particles positions to camera space. So, we define the "_billboard.vert_" file as:
+As you can see, we are using two useful modules and a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particle positions to camera space. So, we define the "_billboard.vert_" file as:
 
 ```c++
 void main()
@@ -96,7 +96,7 @@ void main()
 }
 ```
 
-We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. We could easily change this with the "_billboard.glsl_" module we included, which gives us plenty of functions to manipulate billboards (for example, changing their orientation or stretching them taking into account their velocity vector).
+We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned transform function, calling the "_billboard.glsl_" module getQuad function. Particle color data is also passed through, so that it reaches the fragment shader.
 
 ```c++
 vec4[4] transform()
@@ -106,6 +106,8 @@ vec4[4] transform()
     return  getQuad(0.3, 0.3);
 }
 ```
+
+We could easily change this with the "_billboard.glsl_" module we included, which gives us plenty of functions to manipulate billboards (for example, changing their orientation or stretching them taking into account their velocity vector).
 
 It should noted that geometry shaders in GParticles are not limited to this small use case; you can use them as you wish, create your own templates and wacky effects.
 
