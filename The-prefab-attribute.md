@@ -10,10 +10,12 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 **Example 1:** Using the prefab attribute on the emission event
 ```xml
 >> myProject.xml
+
 <emission prefab="prefabs/emission/simpleEmissionPrefab.xml" />
 
-
+--------------------------------------------------------------------------------
 >> simpleEmissionPrefab.xml
+
 <emission iterationStep=100>
 	<override type="atomic" name="emissionAttempts" value=0/>
 
@@ -27,6 +29,7 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 
 ```xml
 >> myProject.xml
+
 <resources prefab="prefabs/resources/defaultResources.xml">
 	<private>
 		<uniform name="maxParticles" type="float" value=200 />
@@ -37,7 +40,7 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 	</global>
 </resources>
 
-
+--------------------------------------------------------------------------------
 >> defaultResources.xml
 <prefab>
 	<resources>
