@@ -1,3 +1,5 @@
+[Resources](https://github.com/tiagoddinis/GParticles/wiki/Resources)
+
 **Tutorials**
 
 [Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
