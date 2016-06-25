@@ -74,6 +74,12 @@ Now let's try the billboard rendertype. **TODO: talk about the beauty of billboa
 In GParticles we use the particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives. In "_Tutorial_3.xml_" we use the following setup:
 
 ```xml
+...
+
+<override type="uniform" name="maxParticles" value=500 />
+
+...
+
 <render>
 	<rendertype type="billboard" path="assets/images/snow.png" />
 
@@ -86,7 +92,7 @@ In GParticles we use the particle position information to create our billboard q
 </render>
 ```
 
-As you can see, we are using two useful modules and a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particle positions to camera space. So, we define the "_billboard.vert_" file as:
+As you can see, we are using two modules ("_billboard.glsl_" has "_utilities.glsl_" dependencies) and a billboard template. This template is very specific to billboard generation, receiving an array with four vec4 position elements in camera space, each corresponding to a vertex of the billboard quad, as input from a function named transform, that will be defined by the user. The template code then projects those quad coordinates into screen space and finally assembles our new primitive. This requires that vertfile only transforms particle positions to camera space. So, we define the "_billboard.vert_" file as:
 
 ```c++
 void main()
@@ -96,7 +102,7 @@ void main()
 }
 ```
 
-We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned transform function, calling the "_billboard.glsl_" module getQuad function. Particle color data is also passed through, so that it reaches the fragment shader.
+We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned transform function, calling the "_billboard.glsl_" module getQuad function. Particle color data is passed through, so that it reaches the fragment shader.
 
 ```c++
 vec4[4] transform()
@@ -107,11 +113,11 @@ vec4[4] transform()
 }
 ```
 
-We could easily change this with the "_billboard.glsl_" module we included, which gives us plenty of functions to manipulate billboards (for example, changing their orientation or stretching them taking into account their velocity vector).
+We could easily change modify our quads with the "_billboard.glsl_" module we included. It provides us with plenty of functions that manipulate billboards (for example, changing their orientation or stretching them taking into account their velocity vector).
 
-It should noted that geometry shaders in GParticles are not limited to this small use case; you can use them as you wish, create your own templates and wacky effects.
+It should also be noted that geometry shaders in GParticles are not limited to this small use case; you can use them as you wish, create your own templates and wacky effects.
 
-All that is left for us to do is changing the fragfile so that it maps the image we indicated with the billboard vertices. The final color can also be altered if we want.
+All that is left for us to do is changing the fragfile, so that it maps the image we indicated with the billboard vertices. The final color can be altered if we want.
 
 ```c++
 uniform sampler2D particleTexture;
@@ -125,7 +131,9 @@ void main()
 }
 ```
 
-If you've been keeping up to this point, congratulations! With a bit of creativity you are now able to design alot of different particle systems. It ain't all over though, see the next **TODO: add link** tutorial to learn how you can make particles interact with the world!
+**TODO: result gif**
+
+Et voilàt. If you've been keeping up to this point, congratulations! With a bit of creativity you are now able to design alot of different particle systems. It ain't all over though, see the next **TODO: add link** tutorial to learn how you can make particles interact with the world!
 
 
 ---
