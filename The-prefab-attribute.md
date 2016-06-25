@@ -42,6 +42,7 @@ The following tags can use the prefab attribute: [resources](https://github.com/
 
 -----------------------------------------------------------------------------------
 >> defaultResources.xml
+
 <resources>
 	<private>
 		...
