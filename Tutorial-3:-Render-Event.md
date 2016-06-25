@@ -49,7 +49,7 @@ We'll start with the "model" rendertype and draw our particles as spheres.
 </render>
 ```
 
-Because we are using this [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag), after the header generation **TODO: add link to header generation, should talk about variable name change in render event**, our shader gains access to 3 new resources relative to every model vertex: vertexPosition, vertexNormal and texCoord. The names are pretty self-explanatory. If we want to draw a model on every instance of a particle we'll need to take into account every model vertex vertexPosition and offset it with the particle's own position, like so:
+Because we are using this rendertype, after the header generation **TODO: add link to header generation, should talk about variable name change in render event**, our shader gains access to 3 new resources relative to every model vertex: vertexPosition, vertexNormal and texCoord. The names are pretty self-explanatory. If we want to draw a model on every instance of a particle we'll need to take into account every model vertex vertexPosition and offset it with the particle's own position, like so:
 
 ```c++
 void main()
