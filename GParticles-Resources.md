@@ -3,11 +3,11 @@ A particle system can be viewed as a large collection of data that is processed 
 * **Atomics** - Atomics are unsigned integer hardware counters that can only be incremented, decremented and have its value read. Although their functionality is limited, atomics are very useful on such a parallel environment as the GPU is. We can use atomics to count processing iterations, alive particles or keep track of a buffer index, assuming its data is tightly packed.
 * **Uniforms** - Uniforms work as global variables on the programs that process particle data, immutable during the execution of one of such programs.
 
-To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how their resources should be loaded.
+To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how they should be loaded.
 
-An [instance] resource should have an instance present in every project psystem. If we define a buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding particle system.
+An [instance] resource should have be present in every particle system of the project. For example, if we define an instance buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding particle system.
 
-A [global] resource does not belong to any particle system.
+A [global] resource does not belong to a particular system, and can be accessed by all of them.
 
 Below is the resource configuration used in every GParticles tutorial, stored inside the "_prefabs/defaultResources.xml_" file,
 
