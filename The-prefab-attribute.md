@@ -4,6 +4,10 @@ In case you want to use most of a prefab configuration with the exception of som
 
 The following tags can use the prefab attribute: [resources](https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag), [psystem](https://github.com/tiagoddinis/ParticleSystem/wiki/psystem-tag), [events](https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag), [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag), [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag), [collision](https://github.com/tiagoddinis/ParticleSystem/wiki/collision-tag), [render](https://github.com/tiagoddinis/ParticleSystem/wiki/render-tag).
 
+**What has precedence**
+
+**Sometimes addition, sometimes overriding**
+
 **Example 1:** Using the prefab attribute
 ```xml
 >> myProject.xml
