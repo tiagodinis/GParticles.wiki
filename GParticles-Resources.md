@@ -5,9 +5,9 @@ A particle system can be viewed as a large collection of data that is processed 
 
 * **Uniforms** - Uniforms work as global variables on the programs that process particle data, immutable during the execution of one of such programs;
 
-To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how they should be loaded.
+To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how they should be initialized.
 
-An [instance] resource should be present in every particle system of the project. For example, if we define an instance buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding particle system.
+An [instance] resource refers to a property every particle of the project should have, and so, a new instance is create for every particle system. For example, if we define an [instance]() buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding system.
 
 A [global] resource does not belong to a particular system, and can be accessed by all of them.
 
