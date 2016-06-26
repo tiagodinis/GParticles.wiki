@@ -7,11 +7,11 @@ A particle system can be viewed as a large collection of data that is processed 
 
 To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how they should be initialized.
 
-An [instance] resource refers to a property every particle of the project should have, and so, a new instance is create for every particle system. For example, if we define an [instance]() buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding system.
+An [instance] resource refers to a property every particle of the project should have, and so, a new instance is created for every particle system. For example, if we define an [instance]() buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding system.
 
-A [global] resource does not belong to a particular system, and can be accessed by all of them.
+A [global] resource does not belong to a particular system, can be accessed by all of them, and as such, has only one global instance.
 
-Below is the resource configuration file used in every GParticles tutorial, located in the "_prefabs/resources/_" folder, and a good example of how everything just described comes together:
+Below is the resource configuration file used in every GParticles tutorial (located in the "_prefabs/resources/_" folder), a good example of how everything just described comes together:
 
 ```xml
 <resources>
@@ -46,6 +46,8 @@ None of the above resources is required by a GParticles project, with the except
 
 
 Some modules and templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)) may require some resources, but nothing will nreak as long as you have a maxParticles. EXPLAIN WHY: instance resource initialization. Do not be afraid to create prefabs with, as long as
+
+**Link to header generation** and
 
 ### Changing data on the application side
  **TODO: tutorial 4 should have an example of this and reference this section**
