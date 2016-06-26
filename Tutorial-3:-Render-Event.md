@@ -23,6 +23,7 @@ void main()
 	gl_Position = projection * view * model * @positions;
 }
 
+-----------------------------------------------------------------------------------
 // point.frag
 out vec4 fragColor;
 
