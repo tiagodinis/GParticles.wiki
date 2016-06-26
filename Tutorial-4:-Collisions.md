@@ -84,7 +84,7 @@ void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance
 
 **TODO: result gif**
 
-Awesome! This concludes the tutorial series and its now up to you to come up with interesting effects using GParticles. Stay tuned, however, as more stuff is coming soon!
+Awesome! This concludes the tutorial series and its now up to you to come up with interesting effects using GParticles. Stay tuned, however, as more stuff is coming out soon!
 
 ---
 **Exercises:**
