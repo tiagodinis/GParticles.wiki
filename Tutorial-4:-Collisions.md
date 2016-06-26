@@ -28,6 +28,7 @@ void emission()
 	...
 }
 
+-----------------------------------------------------------------------------------
 // update.glsl
 void update()
 {
@@ -70,6 +71,7 @@ void update()
 	@colors[gid].xyz = vec3(0.1, 0.9, 0.1);
 }
 
+-----------------------------------------------------------------------------------
 // collision.glsl
 void sphereCollision(vec4 sphere, vec3 collisionPoint, vec3 normal)
 {
