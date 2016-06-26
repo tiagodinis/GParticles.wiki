@@ -1,4 +1,4 @@
-**Description:** Tag that holds every private resource.
+**Description:** Tag that holds every instance resource.
 
 **Parent tag:** [resources](https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag)
 
@@ -6,7 +6,7 @@
 
 **Example:**
 ```xml
-<private>
+<instance>
   <buffer ... />
   <buffer ... />
     ...
@@ -18,5 +18,5 @@
   <uniform ... />
   <uniform ... />
     ...
-</private>
+</instance>
 ```
