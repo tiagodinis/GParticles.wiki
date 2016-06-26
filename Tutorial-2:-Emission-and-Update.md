@@ -54,7 +54,7 @@ void update()
 ```
 **TODO: result gif**
 
-Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event we are going to use the "_utilities.glsl_" and "_emission.glsl_" modules, and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
+Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event, we are going to use the "_utilities.glsl_" and "_emission.glsl_" modules, and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
 
 ```xml
 <emission>
@@ -102,7 +102,7 @@ void update()
 ```
 **TODO: result gif**
 
-Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in the beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
+Oh, snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in the beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
 
 ---
 **Exercises:**
