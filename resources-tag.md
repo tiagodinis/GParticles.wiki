@@ -22,5 +22,5 @@
     </resources>
 
 
-2)  <resources prefab='prefabs/resources.xml' />
+2)  <resources prefab="prefabs/resources/defaultResources.xml"/>
 ```
