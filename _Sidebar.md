@@ -1,16 +1,16 @@
 [[GParticles Resources]]
 
-[The prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute)
+[[The prefab attribute]]
 
 **Tutorials**
 
-[Tutorial 1: Our first particle system](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system)
+[Tutorial 1: Our first particle system]]
 
-[Tutorial 2: Emission and Update](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)
+[[Tutorial 2: Emission and Update]]
 
-[Tutorial 3: Render Event](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-3:-Render-Event)
+[[Tutorial 3: Render Event]]
 
-[Tutorial 4: Collisions](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-4:-Collisions)
+[[Tutorial 4: Collisions]]
 
 **XML File**
 <ul>
