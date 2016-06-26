@@ -1,0 +1,1 @@
+used as a trigger for actions or for actual psimulation of pshyical collisions
