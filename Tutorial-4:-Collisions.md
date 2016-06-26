@@ -1,6 +1,6 @@
-Tutorial 4 covers how we can make particles interact with the world through collision detection.
+Tutorial 4 covers how we can make particles interact with the world with collision detection. Here's our goal: create a system whose particles fall into the ground and bounce from it with decreased velocity.
 
-After creating a copy of the "/_Tutorial_3_" folder in the same directory and changing every reference to "Tutorial_4", we open the project definition file. The first thing we need to do is define our colliders, the primitives GParticles is going to test particles against for collision. Lets start by adding a floor to our scene with the colliders] tag, inside [psystem].
+After making a copy of the "/_Tutorial_3_" folder in the same directory and changing every reference to "Tutorial_4", we open the project xml file and define our colliders. Colliders are the primitives that we'll test particles against for collision. Lets start by adding a floor to our scene with the colliders] tag, inside [psystem].
 
 ```xml
 <colliders>
