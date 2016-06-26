@@ -69,8 +69,7 @@ Let's also change the maxParticles uniform override to 2, so we can see what's g
 
 What a sight.
 
-Now let's try the billboard rendertype. **TODO: talk about the beauty of billboards**.
-
+Now let's try the billboard rendertype. Billboards are 2D elements incrusted in a 3D world and one of the most common ways to render particles in applications, since a large amout of them can be drawn in real time with any modern GPU, as they are nothinig but simple polygons (usually quads) capable of transparency. 
 In GParticles, we use the particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives. In "_Tutorial_3.xml_" we use the following setup:
 
 ```xml
