@@ -1,4 +1,4 @@
-[GParticles Resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources)
+[[GParticles Resources]]
 
 [The prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute)
 
