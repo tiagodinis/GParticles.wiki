@@ -48,9 +48,11 @@ void planeCollision()
 }
 ```
 
-We just set our particle position to the point of collision and change their velocity vector so they appear to bounce from the floor surface, now with only 85% of its former intensity. ***TODO: what variables we have access to**. Also note that `reflect` is not a function from a GParticles file, belonging to glsl itself.
+We just set our particle position to the point of collision and change their velocity vector so they appear to bounce from the floor surface, now with only 85% of its former intensity. ***TODO: what variables we have access to**. Also note that `reflect` is not a function from a GParticles file, belonging to glsl itself. We should run the project and see what we've got.
 
-This is all really nice, but you'd be fooling yourself if you thought colliders can only be used to simulate physical collisions. We can use them as triggers or effect volumes for example, setting in motion certain processing operations while particles remain inside the collider volume. We'll explore this by adding a new [static] sphere collider and have particles change color while inside it.
+**TODO: result gif**
+
+Now, this is all really nice, but you'd be fooling yourself if you thought colliders can only be used to simulate physical collisions. We can use them as triggers or effect volumes for example, setting in motion certain processing operations while particles remain inside the collider volume. We'll explore this by adding a new [static] sphere collider and have particles change color while inside it.
 
 ```xml
 <colliders>
@@ -80,22 +82,15 @@ void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance
 }
 ```
 
-
 **TODO: result gif**
 
-
-
-
-
-Also understand that, apart from header generation **TODO add link**, colliders were implemented only with glsl by adding a simple function. We can create so many things this way.
-
-
+Awesome! This concludes the tutorial series and its now up to you to come up with interesting effects using GParticles. Stay tuned, however, as more stuff is coming soon!
 
 ---
 **Exercises:**
 
-* Create two particle systems that model so it looks better.
+* Create two particle systems with a model so our colliders can have a visual representation;
 
-* aaaaaaaaaaaaaaaaaaaaaaa
+* Try to build a waterfall particle system where particles collide with multiple primitives until they reach the floor;
 
 * Run the project once again. Get lost in the marvelous beauty of your creation and imagine the infinte possibilites. You might also realize you hadn't starred the repository yet, to which you act upon with haste.
