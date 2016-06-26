@@ -1,6 +1,6 @@
 Tutorial 4 covers how we can make particles interact with the world with collision detection. Here's our goal: create a system whose particles fall into the ground and bounce from it with decreased velocity.
 
-After making a copy of the "/_Tutorial_3_" folder in the same directory and changing every reference to "Tutorial_4", we open the project xml file and define our colliders. Colliders are the primitives that we'll test particles against for collision. Lets start by adding a floor to our scene with the colliders] tag, inside [psystem].
+After making a copy of the "/_Tutorial_3_" folder in the same directory and changing every reference to "Tutorial_4", we open the project xml file and define our colliders. Colliders are the primitives that we'll test particles against for collision. Lets start by adding a floor to our scene with the [colliders] tag, inside [psystem], right below our maxParticles uniform override, for example.
 
 ```xml
 <colliders>
@@ -8,7 +8,7 @@ After making a copy of the "/_Tutorial_3_" folder in the same directory and chan
 </colliders>
 ```
 
-We defined our floor with a [static] tag, since our collider will never change position. Now, we need to change our "_updateMain.glsl_" template to "_updateCollisionMain.glsl_", including this way the generic collision logic - every particle is tested against every primitive, calling the appropriate collider function if there was a collision. We also need to reference the file with our collision functions:
+Notice we defined our floor with a [static] tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" template to "_updateCollisionMain.glsl_", including this way the generic collision logic - every particle is tested against every primitive, calling the appropriate collider function if there was a collision. We also need to reference the file with our collision functions:
 
 ```xml
 <update>
