@@ -1,4 +1,4 @@
-**Description:** Tag that holds the definition of an unifom to load. Uniforms work as global variables on the programs that process  particle data, and do not change during the execution of one of such programs.
+**Description:** Tag that holds the definition of an unifom to load. Uniforms work as global variables on the programs that process particle data, and have immutable value during the execution of one of such programs;
 
 **Parent tag:** [private](https://github.com/tiagoddinis/ParticleSystem/wiki/private-tag), [global](https://github.com/tiagoddinis/ParticleSystem/wiki/global-tag)
 
