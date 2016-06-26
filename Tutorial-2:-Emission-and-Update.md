@@ -40,7 +40,7 @@ Now lets try and add some randomness to the particles movement. For this, we can
 </update>
 ```
 
-The "_utilities.glsl_" module defines the function `randInRange`, that, surprise, surpr~ise, generates random floats in the given range. We can use this to alter every component of our particle positions in `update`:
+The "_utilities.glsl_" module defines the function `randInRange`, that, surprise, surprise, generates random floats in the given range. We can use this to alter every component of our particle positions in `update`:
 
 ```c++
 void update()
@@ -93,6 +93,7 @@ void emission()
     @colors[gid] = vec4(0.1,0.9,0.1,1);
 }
 
+-----------------------------------------------------------------------------------
 // update.glsl
 void update()
 {
@@ -101,7 +102,7 @@ void update()
 ```
 **TODO: result gif**
 
-Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
+Oh snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in the beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
 
 ---
 **Exercises:**
