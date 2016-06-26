@@ -4,7 +4,7 @@
 
 **Tutorials**
 
-[Tutorial 1: Our first particle system]]
+[[Tutorial 1: Our first particle system]]
 
 [[Tutorial 2: Emission and Update]]
 
