@@ -26,5 +26,5 @@
     </psystem>
 
 
-2)  <psystem prefab='prefabs/events/virusPuddle.xml' />
+2)  <psystem prefab='prefabs/psystem/virusPuddle.xml' />
 ```
