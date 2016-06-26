@@ -17,5 +17,6 @@
     </emission>
 
 
-2)  <emission prefab='prefabs/simpleEmission.xml' />
+2)  <emission prefab="prefabs/emission/simpleEmissionPrefab.xml" />
+
 ```
