@@ -8,12 +8,12 @@
 
 ```xml
 <project>
-  <resources>
-    ...
-  </resources>
+	<resources>
+	...
+	</resources>
 
-  <psystem>
-    ...
-  </psystem>
+	<psystem>
+	...
+	</psystem>
 </project>
 ```
