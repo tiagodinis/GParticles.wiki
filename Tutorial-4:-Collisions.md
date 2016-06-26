@@ -8,7 +8,7 @@ After making a copy of the "/_Tutorial_3_" folder in the same directory and chan
 </colliders>
 ```
 
-Notice we defined our floor with a [static] tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" template to "_updateCollisionMain.glsl_", including this way the generic collision logic - every particle is tested against every primitive, calling the appropriate collider function if there was a collision. We also need to reference the file with our collision functions:
+Notice we defined our floor with a [static] tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" reference to "_updateCollisionMain.glsl_", so we use a template file that includes the generic collision logic - every particle is tested against every primitive, and the appropriate collider function is called if there was a collision. We also need to reference the file with our collision functions, "_collision.glsl_".
 
 ```xml
 <update>
@@ -18,7 +18,7 @@ Notice we defined our floor with a [static] tag, since our collider will never c
 	<file path="templates/updateCollisionMain.glsl" />
 </update>
 ```
-Then we move on to the function files. We increase our particles initial lifetime to 10 and add a gravity force to their velocity vector:
+Then, we move on to the function files. We increase our particles initial lifetime to 10 and add a gravity force to their velocity vector:
 
 ```c++
 // emission.glsl
@@ -36,9 +36,7 @@ void update()
 }
 ```
 
-**TODO: result gif**
-
-Moving on to the "_collision.glsl_" we add two functions: `sphereCollision` and `planeCollision`.
+Moving on to the "_collision.glsl_" file we add two functions: `sphereCollision` and `planeCollision`.
 
 ```c++
 void sphereCollision()
