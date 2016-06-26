@@ -1,6 +1,6 @@
 **Description:** Tag that holds a file path of the event shader. This shader can be split in different files, in which case you can use multiple file tags to compose the final shader. The contents of every file are concatenated following the file tag order.
 
-**Parent tag:** [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag), [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag), [collision](https://github.com/tiagoddinis/ParticleSystem/wiki/collision-tag), [vertexShader](https://github.com/tiagoddinis/ParticleSystem/wiki/vertexShader-tag), [geometryShader](https://github.com/tiagoddinis/ParticleSystem/wiki/geometryShader-tag), [fragmentShader](https://github.com/tiagoddinis/ParticleSystem/wiki/fragmentShader-tag)
+**Parent tag:** [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag), [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag)
 
 **Child tags:** none
 
