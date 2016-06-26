@@ -18,7 +18,7 @@
   <ul>
     <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag">resources</a></li>
     <ul>
-      <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/private-tag">private</a></li>
+      <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/isntance-tag">instance</a></li>
       <ul>
         <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag">buffer</a></li>
         <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag">atomic</a></li>
