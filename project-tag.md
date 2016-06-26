@@ -9,11 +9,11 @@
 ```xml
 <project>
 	<resources>
-	...
+		...
 	</resources>
 
 	<psystem>
-	...
+		...
 	</psystem>
 </project>
 ```
