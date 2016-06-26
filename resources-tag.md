@@ -2,7 +2,7 @@
 
 **Parent tag:** [project](https://github.com/tiagoddinis/ParticleSystem/wiki/project-tag)
 
-**Child tags:** [private](https://github.com/tiagoddinis/ParticleSystem/wiki/private-tag), [global](https://github.com/tiagoddinis/ParticleSystem/wiki/global-tag)
+**Child tags:** [instance](https://github.com/tiagoddinis/ParticleSystem/wiki/instance-tag), [global](https://github.com/tiagoddinis/ParticleSystem/wiki/global-tag)
 
 | attribute | type | description
 |-----------|------|-------------
