@@ -43,10 +43,4 @@ Below is the resource configuration file used in every GParticles tutorial (loca
 </resources>
 ```
 
-None of the above resources is required a priori by a GParticles project. However, when using modules and templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)), we'll need to guarantee the resources they reference are available.
-
-
-**Link to header generation**
-and
-### Changing data on the application side
- **TODO: tutorial 4 should have an example of this and reference this section**
+None of the above resources is required a priori by a GParticles project, with the exception of the maxParticles uniform, which must be present to set [instance](https://github.com/tiagoddinis/GParticles/wiki/instance-tag) buffer sizes in an uniform way. Also, when using modules and templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)), we'll need to guarantee the resources they reference are available.
