@@ -34,9 +34,9 @@ void main()
 
 **TODO: result gif**
 
-So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particulary amazing going on if we run the project. And so, it is time for another tag to make its debut.
+So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particularly amazing going on if we run the project. And so, it is time for another tag to make its debut.
 
-The [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag indicates the particle system render type, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3d primitve, respectively, that is referenced through a file path.
+The [rendertype](https://github.com/tiagoddinis/GParticles/wiki/rendertype-tag) tag indicates the particle system render type, impacting how its particles are represented on screen. The rendertype can be "point", "billboard" and "model", defaulting to "point" if it is not explicitly defined. Also, the "billboard" and "model" rendertypes require an asset, an image and a 3D primitive, respectively, that is referenced by a file path.
 
 We'll start with the "model" rendertype and draw our particles as spheres.
 
@@ -60,7 +60,7 @@ void main()
 }
 ```
 
-Let's also change the maxParticles uniform override to 2, so we can see what's going on and have two nice balls moving around :laughing:
+Let's also change the maxParticles uniform override to 2, so we can see what's going on and have two nice balls moving around :smile:
 
 ```xml
 <override type="uniform" name="maxParticles" value=2 />
@@ -71,7 +71,7 @@ What a sight.
 
 Now let's try the billboard rendertype. **TODO: talk about the beauty of billboards**.
 
-In GParticles we use the particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives. In "_Tutorial_3.xml_" we use the following setup:
+In GParticles, we use the particle position information to create our billboard quad, with the help of a [geometry shader](https://www.opengl.org/wiki/Geometry_Shader), able to process and generate 3D primitives. In "_Tutorial_3.xml_" we use the following setup:
 
 ```xml
 ...
@@ -102,7 +102,7 @@ void main()
 }
 ```
 
-We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned `transform` function, calling the "_billboard.glsl_" module `getQuad` function. Particle color data is passed through, so that it reaches the fragment shader.
+We'll draw our billboards as they usually appear in 3D applications, facing the camera at all times. To do so, we define the previously mentioned `transform` function, calling the "_billboard.glsl_" module `getQuad` function. Particle color data is passed through so that it reaches the fragment shader.
 
 ```c++
 vec4[4] transform()
@@ -117,7 +117,7 @@ We could easily change modify our quads with the "_billboard.glsl_" module we in
 
 It should also be noted that geometry shaders in GParticles are not limited to this small use case; you can use them as you wish, create your own templates and wacky effects.
 
-All that is left for us to do is changing the fragfile, so that it maps the image we indicated with the billboard vertices. We'll also change the final image color.
+All that is left for us to do is changing the fragfile so that it maps the image we indicated with the billboard vertices. We'll also change the final image color.
 
 ```c++
 uniform sampler2D particleTexture;
@@ -133,11 +133,11 @@ void main()
 
 **TODO: result gif**
 
-Et voilàt, a billboard particle system. If you've been keeping up to this point, congratulations! With a bit of creativity you are now able to design alot of different particle systems. It ain't all over though, see the next **TODO: add link** tutorial to learn how you can make particles interact with the world!
+Et voilàt, a billboard particle system. If you've been keeping up to this point, congratulations! With a bit of creativity, you are now able to design a lot of different particle systems. It ain't all over though, see the next **TODO: add link** tutorial to learn how you can make particles interact with the world!
 
 ---
 **Exercises:**
 
-* Starting from our model rendertype example, create a particle system where both spheres move in circles around the origin, changing colors after a full circle. Also try to improve the particle looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
+* Starting from our model rendertype example, create a particle system where both spheres move in circles around the origin, changing colors after a full circle. Also, try to improve the particle looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
 * Find a way to make the billboard particle system rotate around itself. Experiment with the "_billboard.glsl_" functions and see if you can make them look better in regards to the particle system movement.
 * How about choosing one particle to have a different color and propagate that color to other particles in close proximity?
