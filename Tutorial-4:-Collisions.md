@@ -18,7 +18,7 @@ Notice we defined our floor with a [static] tag, since our collider will never c
 	<file path="templates/updateCollisionMain.glsl" />
 </update>
 ```
-Then, we move on to the function files. We increase our particles initial lifetime to 10 and add a gravity force to their velocity vector:
+Then, in the `emission` and `update` functions, we increase our particles initial lifetime to 10 and add a constant gravity force to their velocity vector:
 
 ```c++
 // emission.glsl
@@ -36,13 +36,10 @@ void update()
 }
 ```
 
-Moving on to the "_collision.glsl_" file we add two functions: `sphereCollision` and `planeCollision`.
+Next, we move on to the "_collision.glsl_" file. The new template being referenced calls two functions: `sphereCollision` and `planeCollision`. Even if we only use one type of primitve, meaning the other function is never called, we still have to provide its definition. With that in mind, we define these functions like so:
 
 ```c++
-void sphereCollision()
-{
-	;
-}
+void sphereCollision(){}
 
 void planeCollision()
 {
@@ -51,29 +48,33 @@ void planeCollision()
 }
 ```
 
-Great. and in our `sphereCollision`we need to add
+We just set our particle position to the point of collision and change their velocity vector so they appear to bounce from the floor surface, now with only 85% of its former intensity. ***TODO: what variables we have access to**. Also note that `reflect` is not a function from a GParticles file, belonging to glsl itself.
+
+This is all really nice, but you'd be fooling yourself if you thought colliders can only be used to simulate physical collisions. We can use them as triggers or effect volumes for example, setting in motion certain processing operations while particles remain inside the collider volume. We'll explore this by adding a new [static] sphere collider and have particles change color while inside it.
+
+```xml
+<colliders>
+	<static type="plane" x=0 y=1 z=0 d=3 />
+</colliders>
+```
+
+We can see inside the "_updateCollisionMain.glsl_" template that collision processing takes place after `update`. So, we can accomplish the desired effect if we always set the original color in `update` and override it to red when the particle is inside the sphere collider and `sphereCollision` is called.
 
 ```c++
-void sphereCollision()
+void sphereCollision(vec4 sphere, vec3 collisionPoint, vec3 normal)
 {
 	@colors[gid].xyz = vec3(0.9, 0.1, 0.1);
 }
 
-...
+void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance)
+{
+	...
+}
 ```
 
-our "_collision.glsl_" file. Here,
-
-beacuse the template references two functions we have to provide them:
-
-Now Lets start by adding gravity and Change lifetime in emission
-
-used as a trigger for actions or for actual psimulation of pshyical collisions, lets add another plane primitive, use plane data (position and stuff) to decide what to do.
+**TODO: result gif**
 
 
-
-Colliders dont have
-Between our particle system origin and floor lets add a sphere collider and have an any particle that comes in contact with it change color.
 
 
 
