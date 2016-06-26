@@ -39,6 +39,15 @@ void update()
 Next, we move on to the "_collision.glsl_" file. The new template being referenced calls two functions: `sphereCollision` and `planeCollision`. Even if we only use one type of primitve, meaning the other function is never called, we still have to provide its definition. With that in mind, we define these functions like so:
 
 ```c++
+// update.glsl
+void update()
+{
+	...
+
+	@colors[gid].xyz = vec3(0.1, 0.9, 0.1);
+}
+
+// collision.glsl
 void sphereCollision(){}
 
 void planeCollision()
