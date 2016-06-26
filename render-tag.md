@@ -2,7 +2,7 @@
 
 **Parent tag:** [events](https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag)
 
-**Child tags:** [override](https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag), [rendertype](https://github.com/tiagoddinis/ParticleSystem/wiki/rendertype-tag), [vertexShader](https://github.com/tiagoddinis/ParticleSystem/wiki/vertexShader-tag), [geometryShader](https://github.com/tiagoddinis/ParticleSystem/wiki/geometry-tag), [fragmentShader](https://github.com/tiagoddinis/ParticleSystem/wiki/fragmentShader-tag)
+**Child tags:** [override](https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag), [rendertype](https://github.com/tiagoddinis/ParticleSystem/wiki/rendertype-tag), [vertfile](https://github.com/tiagoddinis/ParticleSystem/wiki/vertfile-tag), [geomfile](https://github.com/tiagoddinis/ParticleSystem/wiki/geomfile-tag), [fragfile](https://github.com/tiagoddinis/ParticleSystem/wiki/fragfile-tag)
 
 | attribute | type | description
 |-----------|------|-------------
@@ -11,23 +11,17 @@
 **Examples:**
 
 ```xml
-1)  <render>
-      <override ... />
+1)	<render>
+		<override ... />
 
-      <rendertype ... />
+		<rendertype ... />
 
-      <vertexShader>
-        ...
-      </vertexShader>
+		<vertfile>
 
-      <geometryShader>
-        ...
-      </geometryShader>
+		<geomfile>
 
-      <fragmentShader>
-        ...
-      </fragmentShader>
-    </render>
+		<fragfile>
+	</render>
 
 
 2)  <render prefab='prefabs/simplePointRender.xml' />
