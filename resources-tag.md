@@ -11,15 +11,15 @@
 **Examples:**
 
 ```xml
-1)  <resources>
-      <private>
-        ...
-      </private>
+1) 	<resources>
+		<private>
+			...
+		</private>
 
-      <global>
-        ...
-      </global>
-    </resources>
+		<global>
+			...
+		</global>
+	</resources>
 
 
 2)  <resources prefab="prefabs/resources/defaultResources.xml"/>
