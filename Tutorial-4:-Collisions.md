@@ -39,15 +39,6 @@ void update()
 Next, we move on to the "_collision.glsl_" file. The new template being referenced calls two functions: `sphereCollision` and `planeCollision`. Even if we only use one type of primitve, meaning the other function is never called, we still have to provide its definition. With that in mind, we define these functions like so:
 
 ```c++
-// update.glsl
-void update()
-{
-	...
-
-	@colors[gid].xyz = vec3(0.1, 0.9, 0.1);
-}
-
-// collision.glsl
 void sphereCollision(){}
 
 void planeCollision()
@@ -70,6 +61,14 @@ This is all really nice, but you'd be fooling yourself if you thought colliders 
 We can see inside the "_updateCollisionMain.glsl_" template that collision processing takes place after `update`. So, we can accomplish the desired effect if we always set the original color in `update` and override it to red when the particle is inside the sphere collider and `sphereCollision` is called.
 
 ```c++
+// update.glsl
+void update()
+{
+	...
+	@colors[gid].xyz = vec3(0.1, 0.9, 0.1);
+}
+
+// collision.glsl
 void sphereCollision(vec4 sphere, vec3 collisionPoint, vec3 normal)
 {
 	@colors[gid].xyz = vec3(0.9, 0.1, 0.1);
@@ -81,6 +80,7 @@ void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance
 }
 ```
 
+
 **TODO: result gif**
 
 
@@ -89,12 +89,13 @@ void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance
 
 Also understand that, apart from header generation **TODO add link**, colliders were implemented only with glsl by adding a simple function. We can create so many things this way.
 
+
+
 ---
 **Exercises:**
 
 * Create two particle systems that model so it looks better.
 
+* aaaaaaaaaaaaaaaaaaaaaaa
 
-Starting from our model rendertype example, create a particle system where both spheres move in circles around the origin, changing colors after a full circle. Also, try to improve the particle looks by implementing the [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) model.
-* Find a way to make the billboard particle system rotate around itself. Experiment with the "_billboard.glsl_" functions and see if you can make them look better in regards to the particle system movement.
-* How about choosing one particle to have a different color and propagate that color to other particles in close proximity?
+* Run the project once again. Get lost in the marvelous beauty of your creation and imagine the infinte possibilites. You might also realize you hadn't starred the repository yet, to which you act upon with haste.
