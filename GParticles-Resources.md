@@ -10,7 +10,7 @@ To load our projects with resources we declare their corresponding tags, [buffer
 <a name="instanceResource"/>
 An [instance] resource refers to a property every particle of the project should have, and so, a new instance is created for every particle system. For example, if we define an [instance]() buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding system.
 
-A [global] resource does not belong to a particular system, can be accessed by all of them, and as such, has only one global instance.
+A [global](https://github.com/tiagoddinis/GParticles/wiki/global-tag) resource does not belong to a particular system, can be accessed by all of them, and as such, has only one global instance.
 
 Below is the resource configuration file used in every GParticles tutorial (located in the "_prefabs/resources/_" folder), a good example of how everything just described comes together:
 
