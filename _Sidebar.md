@@ -10,6 +10,8 @@
 
 [Tutorial 3: Render Event](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-3:-Render-Event)
 
+[Tutorial 4: Collisions](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-4:-Collisions)
+
 **XML File**
 <ul>
   <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/project-tag">project</a></li>
