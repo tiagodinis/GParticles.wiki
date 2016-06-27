@@ -47,7 +47,7 @@ Below is the resource configuration file used in every GParticles tutorial (loca
 
 None of the above resources is required a priori by a GParticles project, with the exception of the maxParticles uniform, which must be present to set [instance](https://github.com/tiagoddinis/GParticles/wiki/instance-tag) buffer sizes in an uniform way. Also, when using modules and templates (introduced in [Tutorial 2](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update)), we'll need to guarantee the resources they reference are available.
 
-### Header Generation
+### <a name="headerGeneration"/>Header Generation
 
 With the loading of a project, GParticles generates automatically all the required event headers, the glsl portions of code that declare the available inputs and variables on the shader. This process is based on the resource and collider configurations indicated on the xml files. Below is showcased an example of the generation of an update event header:
 
