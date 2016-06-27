@@ -1,8 +1,8 @@
 A particle system can be viewed as a large collection of data that is processed following certain rules. In GParticles, this data can be stored in 3 different types of resources:
 <a name="buffers"/>
 * **Buffers** - fixed size arrays of a certain element type. Their main use case is the representation of one property of the system particles (e.g., their lifetimes or velocity), each buffer index refering to a different particle. Buffers are also commonly used as a way to communicate between different particle systems;
-<a name="atomics"/>
-* **Atomics** - unsigned integer hardware counters that can only be incremented, decremented and have its value read. Although their functionality is limited, atomics are very useful on such a parallel environment as the GPU is. We can use atomics to count processing iterations, alive particles or keep track of a buffer index, assuming its data is tightly packed;
+
+* <a name="atomics"/>**Atomics** - unsigned integer hardware counters that can only be incremented, decremented and have its value read. Although their functionality is limited, atomics are very useful on such a parallel environment as the GPU is. We can use atomics to count processing iterations, alive particles or keep track of a buffer index, assuming its data is tightly packed;
 <a name="uniforms"/>
 * **Uniforms** - global variables on the programs that process particle data, and have immutable value during the execution of one of such programs;
 
