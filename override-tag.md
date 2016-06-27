@@ -1,4 +1,4 @@
-**Description:** Tag that represents the override of a previously defined resource. This tag can be used inside an event tag or as a direct child of the psystem tag. As an event child, this tag indicates the override should happen every single time, just before the parent event is processed. As a direct child of the psystem, this tag indicates the override of resource at the beginning of a particle system's lifetime.
+**Description:** Tag that represents the override of a previously defined resource. This tag can be used inside an [event](https://github.com/tiagoddinis/GParticles/wiki/events-tag) tag or as a direct child of the [psystem](https://github.com/tiagoddinis/GParticles/wiki/psystem-tag) tag. As an [event](https://github.com/tiagoddinis/GParticles/wiki/events-tag) child, this tag indicates the override should happen every single time, just before the parent event is processed. As a direct child of [psystem](https://github.com/tiagoddinis/GParticles/wiki/psystem-tag), this tag indicates the override of resource at the beginning of a particle system's lifetime.
 
 Currently, buffer overrides are not supported.
 
@@ -16,8 +16,8 @@ Currently, buffer overrides are not supported.
 
 ```xml
 1)	<psystem name="rocket">
-		<override type="uniform" name="toCreate" value=5/>
-		<override type="uniform" name="maxParticles" value=500/>
+		<override type="uniform" name="toCreate" value=5 />
+		<override type="uniform" name="maxParticles" value=500 />
 
 		<properties>
 			...
@@ -30,7 +30,7 @@ Currently, buffer overrides are not supported.
 
 
 2)	<emission>
-		<override type="atomic" name="rocket_emissionAttempts" value=0/>
+		<override type="atomic" name="rocket_emissionAttempts" value=0 />
 			...
 	</emission>
 ```
