@@ -26,5 +26,5 @@
 	</events>
 
 
-2)	<events prefab="prefabs/flockingBehaviour.xml">
+2)	<events prefab="prefabs/flockingBehaviour.xml" />
 ```
