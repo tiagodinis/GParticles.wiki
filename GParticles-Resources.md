@@ -9,7 +9,7 @@ A particle system can be viewed as a large collection of data that is processed 
 To load our projects with resources we declare their corresponding tags, [buffer](https://github.com/tiagoddinis/ParticleSystem/wiki/buffer-tag), [atomic](https://github.com/tiagoddinis/ParticleSystem/wiki/atomic-tag) and [uniform](https://github.com/tiagoddinis/ParticleSystem/wiki/uniform-tag), inside domain tags that tell GParticles how they should be initialized.
 
 <a name="instance"/>
-An [instance] resource refers to a property every particle of the project should have, and so, a new instance is created for every particle system. For example, if we define an [instance]() buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding system.
+An [instance](https://github.com/tiagoddinis/GParticles/wiki/instance-tag) resource refers to a property every particle of the project should have, and so, a new instance is created for every particle system. For example, if we define an [instance]() buffer named "_positions_" and 2 particle systems named "_ps1_" and "_ps2_", GParticles will load 2 buffers with names "_ps1_positions_" and "_ps2_positions_", each belonging to their corresponding system.
 
 <a name="global"/>
 A [global](https://github.com/tiagoddinis/GParticles/wiki/global-tag) resource does not belong to a particular system, can be accessed by all of them, and as such, has only one global instance.
