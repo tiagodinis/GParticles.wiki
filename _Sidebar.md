@@ -44,6 +44,10 @@
         <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/lifetime-tag">lifetime</a></li>
         <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/numWorkGroups-tag">numWorkGroups</a></li>
       </ul>
+      <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/colliders-tag">colliders</a></li>
+        <ul>
+          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/static-tag">static</a></li>
+        </ul>
       <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag">events</a></li>
       <ul>
         <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag">emission</a></li>
