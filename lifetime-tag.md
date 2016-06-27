@@ -7,10 +7,13 @@
 | attribute | type | description
 |-----------|------|-------------
 | value | float | particle system's lifetime
+| unit | string | time unit of the lifetime value
 | looping | bool | loop particle system after death
 
-**Example:**
+**Examples:**
 
 ```xml
-<lifetime limit=3 looping="false"/>
+1)	<lifetime value=3 unit="seconds" looping="true" />
+
+2)	<lifetime value=700 unit="milliseconds" looping="false" />
 ```
