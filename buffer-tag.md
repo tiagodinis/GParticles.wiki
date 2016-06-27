@@ -1,4 +1,4 @@
-**Description:** Tag that holds the definition of a [buffer](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#buffers) to load. A buffer is a 1 dimensional container of a given number of elements and type.
+**Description:** Tag that holds the definition of a [buffer](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#buffers) to load. A buffer is a 1 dimensional container of a given number of elements and type. Every type component defaults to 0 the buffer is first created.
 
 **Parent tag:** [private](https://github.com/tiagoddinis/ParticleSystem/wiki/private-tag), [global](https://github.com/tiagoddinis/ParticleSystem/wiki/global-tag)
 
