@@ -49,6 +49,7 @@ layout(std430, binding = 9) buffer Puddle_positions
 };
 	...
 
+uniform mat4 model, view, projection;
 uniform float puddle_maxParticles;
 	...
 
@@ -70,10 +71,21 @@ const vec4 planes[MAX_PLANES] =
 	...
 ```
 
-On the render event. The
-The model matrix is constructed from the [properties](https://github.com/tiagoddinis/GParticles/wiki/position-tag), [rotation](https://github.com/tiagoddinis/GParticles/wiki/rotation-tag) and [scale](https://github.com/tiagoddinis/GParticles/wiki/scale-tag) tags located inside [properties](https://github.com/tiagoddinis/GParticles/wiki/properties-tag).
-The view matrix is provided from the application side to the `processParticles` function (as demonstrated in [Tutorial 1](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1%3A-Our-first-particle-system)).
-The projection matrix is instanciated every iteration based on the window dimensions stored on the GPDATA singleton (also referenced in [Tutorial 1](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1%3A-Our-first-particle-system)).
+On the above example we can notice the presence of three uniforms that were not declared on the xml file: the model, view and projection matrix. The model matrix is constructed from the [properties](https://github.com/tiagoddinis/GParticles/wiki/position-tag), [rotation](https://github.com/tiagoddinis/GParticles/wiki/rotation-tag) and [scale](https://github.com/tiagoddinis/GParticles/wiki/scale-tag) tags located inside [properties](https://github.com/tiagoddinis/GParticles/wiki/properties-tag). The view matrix is provided from the application side to the `processParticles` function, while the projection matrix is instantiated every iteration based on the window dimensions stored on the GPDATA singleton. These last two processes are demonstrated in [Tutorial 1](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1%3A-Our-first-particle-system).
+
+This is the extent of header generation on the emission and update events. The render event, however, has one more quirk. Since it 
+
+Lets imagine a resource named ... . So we would have
+
+| with geometry? | vertex IN | vertex OUT | geometry IN | geometry OUT | fragment IN | fragment OUT
+|----------------|-----------|------------|-------------|--------------|-------------|-------------
+| vertex | res| [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/the-prefab-attribute)
+| geometry |
+| fragment |
+
+
+With a geometry shader
+
 
 **TODO: talk about render variable changes with example**
 
