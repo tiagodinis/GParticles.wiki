@@ -1,4 +1,4 @@
-**Description:** Tag that contains all render event data.
+**Description:** Tag that contains all the render event data.
 
 **Parent tag:** [events](https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag)
 
@@ -16,13 +16,15 @@
 
 		<rendertype ... />
 
-		<vertfile>
+		<vertfile ... />
 
-		<geomfile>
+		<geomfile ... />
+		<geomfile ... />
+		<geomfile ... />
 
-		<fragfile>
+		<fragfile ... />
 	</render>
 
 
-2)  <render prefab='prefabs/simplePointRender.xml' />
+2)	<render prefab='prefabs/render/simplePointRender.xml' />
 ```
