@@ -70,4 +70,6 @@ const vec4 planes[MAX_PLANES] =
 	...
 ```
 
+**TODO: talk about render variable changes with example**
+
 When unsure about what resources might be available for a function being defined, or simply having trouble debugging a certain event, we can always check the final generated file, found inside the "_/dumps_" folder.
