@@ -1,4 +1,4 @@
-**Description:** Tag that contains all emission event data.
+**Description:** Tag that contains all the update event data.
 
 **Parent tag:** [events](https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag)
 
@@ -6,16 +6,18 @@
 
 | attribute | type | description
 |-----------|------|-------------
+| iterationStep | uint | specifies update event iteration interval in milliseconds
 | prefab | string | [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/the-prefab-attribute)
 
 **Examples:**
 
 ```xml
-1)  <update>
-      <override ... />
-      <file ... />
-    </update>
+1)	<update iterationStep=0>
+		<override ... />
+		<file ... />
+		<file ... />
+	</update>
 
 
-2)  <update prefab='prefabs/simpleUpdate.xml' />
+2)	<update iterationStep=20 prefab='prefabs//simpleUpdate.xml' />
 ```
