@@ -1,4 +1,4 @@
-**Description:** Tag that contains all emission event data.
+**Description:** Tag that contains all the emission event data.
 
 **Parent tag:** [events](https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag)
 
