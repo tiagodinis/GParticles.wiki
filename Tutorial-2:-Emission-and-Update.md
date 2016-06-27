@@ -30,6 +30,8 @@ Here, we are accessing the particle positions buffer with gid, the current parti
 
 The @ character is used in GParticles as a generic, easy way to reference [instance resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance). When loading a project and all its accompanying files, every @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag has "simple" as its value, `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required [instance resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance).
 
+If you want to learn more about how resources are handled in GParticles, be sure to check the [GParticles Resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) and [Header Generation](https://github.com/tiagoddinis/GParticles/wiki/Header-Generation) pages.
+
 Now lets try and add some randomness to the particles movement. For this, we can use the "_utilities.glsl_" module that already provides us with the required functionality.
 
 ```xml
