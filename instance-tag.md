@@ -1,4 +1,4 @@
-**Description:** Tag that holds every instance resource.
+**Description:** Tag that holds every [instance](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance) resource.
 
 **Parent tag:** [resources](https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag)
 
@@ -7,16 +7,16 @@
 **Example:**
 ```xml
 <instance>
-  <buffer ... />
-  <buffer ... />
-    ...
+	<buffer ... />
+	<buffer ... />
+		...
 
-  <atomic... />
-  <atomic... />
-    ...
+	<atomic... />
+	<atomic... />
+		...
 
-  <uniform ... />
-  <uniform ... />
-    ...
+	<uniform ... />
+	<uniform ... />
+		...
 </instance>
 ```
