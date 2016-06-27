@@ -6,7 +6,7 @@
 
 | attribute | type | description
 |-----------|------|-------------
-| iterationStep | uint | specifies update event iteration interval in milliseconds
+| iterationStep | uint | specifies the update event iteration interval in milliseconds
 | prefab | string | [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/the-prefab-attribute)
 
 **Examples:**
