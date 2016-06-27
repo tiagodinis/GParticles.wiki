@@ -12,13 +12,12 @@
 **Examples:**
 
 ```xml
-1)	<emission>
+1)	<emission iterationStep=0>
 		<override ... />
 		<file ... />
 		<file ... />
 	</emission>
 
 
-2)	<emission prefab="prefabs/emission/simpleEmissionPrefab.xml" />
-
+2)	<emission iterationStep=100 prefab="prefabs/emission/simpleEmissionPrefab.xml" />
 ```
