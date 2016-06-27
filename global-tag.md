@@ -1,4 +1,4 @@
-**Description:** Tag that holds every global resource.
+**Description:** Tag that holds every [global](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#global) resource.
 
 **Parent tag:** [resources](https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag)
 
@@ -7,16 +7,16 @@
 **Example:**
 ```xml
 <global>
-  <buffer ... />
-  <buffer ... />
-    ...
+	<buffer ... />
+	<buffer ... />
+		...
 
-  <atomic... />
-  <atomic... />
-    ...
+	<atomic... />
+	<atomic... />
+		...
 
-  <uniform ... />
-  <uniform ... />
-    ...
+	<uniform ... />
+	<uniform ... />
+		...
 </global>
 ```
