@@ -13,7 +13,7 @@
 **Examples:**
 
 ```xml
-1)  <buffer name="lifetimes" elements=512 type="float"/>
+1)  <buffer name="lifetimes" elements=512 type="float" />
 
-2)  <buffer name="velocities" elements=10 type="vec4"/>
+2)  <buffer name="velocities" elements=10 type="vec4" />
 ```
