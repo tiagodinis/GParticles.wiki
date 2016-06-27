@@ -80,8 +80,4 @@ This is the extent of header generation on the emission and update events. The r
 | no | res | resV | --- | --- | resV | 
 | yes | res | resV | resV | resG | resG
 
-
-With a geometry shader
-
-
-When unsure about what resources might be available for a function being defined, or simply having trouble debugging a certain event, we can always check the final generated file, found inside the "_/dumps_" folder.
+That's it. If you are having trouble understanding the header generation process, you can try running one of the GParticles example projects, such as "_virusPuddles.xml_", and checking the final generated file, found inside the "_/dumps_" folder. This can also be very useful when we are unsure about what resources might be available for the function we defined, or simply when having trouble debugging a certain event.
