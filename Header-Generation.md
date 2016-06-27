@@ -78,7 +78,7 @@ This is the extent of header generation on the emission and update events. The r
 Lets imagine a resource named ... . So we would have
 
 | with geometry? | vertex IN | vertex OUT | geometry IN | geometry OUT | fragment IN |
-|----------------|-----------|------------|-------------|--------------|-------------|
+|:----------------:|:-----------:|:------------:|:-------------:|:--------------:|:-------------:|
 | no | res | resV | --- | --- | resV | 
 | yes | res | resV | resV | resG | resG
 
