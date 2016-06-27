@@ -19,5 +19,5 @@
 	</update>
 
 
-2)	<update iterationStep=20 prefab='prefabs//simpleUpdate.xml' />
+2)	<update iterationStep=20 prefab='prefabs/update/simpleUpdate.xml' />
 ```
