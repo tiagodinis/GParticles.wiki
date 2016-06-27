@@ -15,15 +15,22 @@ Currently, buffer overrides are not supported.
 **Examples:**
 
 ```xml
-1)  <psystem name="rocket">
-      <override type="uniform" name="rocket_toCreate" value=5/>
-      <override type="uniform" name="rocket_maxParticles" value=500/>
-        ...
-    </psystem>
+1)	<psystem name="rocket">
+		<override type="uniform" name="toCreate" value=5/>
+		<override type="uniform" name="maxParticles" value=500/>
+
+		<properties>
+			...
+		</properties>
+
+		<events>
+			...
+		</events>
+	</psystem>
 
 
-2)  <emission>
-      <override type="atomic" name="rocket_emissionAttempts" value=0/>
-        ...
-    </emission>
+2)	<emission>
+		<override type="atomic" name="rocket_emissionAttempts" value=0/>
+			...
+	</emission>
 ```
