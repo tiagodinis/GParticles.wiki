@@ -2,7 +2,7 @@
 
 **Parent tag:** [psystem](https://github.com/tiagoddinis/ParticleSystem/wiki/psystem-tag)
 
-**Child tags:** [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag), [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag), [collision](https://github.com/tiagoddinis/ParticleSystem/wiki/collision-tag), [render](https://github.com/tiagoddinis/ParticleSystem/wiki/render-tag)
+**Child tags:** [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag), [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag), [render](https://github.com/tiagoddinis/ParticleSystem/wiki/render-tag)
 
 | attribute | type | description
 |-----------|------|-------------
