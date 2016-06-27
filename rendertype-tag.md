@@ -13,9 +13,9 @@
 **Example:**
 
 ```xml
-1)  <rendertype type="point" />
+1)	<rendertype type="point" />
 
-2)  <rendertype type="billboard" path="assets/images/snow.png" />
+2)	<rendertype type="billboard" path="assets/images/snow.png" />
 
-3)  <rendertype type="model" path="assets/models/eagle.3ds" />
+3)	<rendertype type="model" path="assets/models/virus/virus.3ds" />
 ```
