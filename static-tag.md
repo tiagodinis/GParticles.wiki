@@ -10,9 +10,9 @@ Currently, the only supported collider primitives are spheres and planes. Sphere
 |-----------|------|-------------
 | type | string | the collider type (sphere, plane)
 | x | float | the collider x component
-| y | float | the collider x component
-| z | float | the collider x component
-| w | float | the collider x component
+| y | float | the collider y component
+| z | float | the collider z component
+| w | float | the collider w component
 
 **Examples:**
 
