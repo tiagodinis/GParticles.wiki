@@ -85,6 +85,8 @@ With the loading of a project, GParticles generates automatically all the requir
 
 **Example file:** final puddle update event shader, found inside "_/dumps_" as "_puddle_update_compute.glsl_"
 ```c++
+	...
+
 ////////////////////////////////////////////////////////////////////////////////
 // RESOURCES
 ////////////////////////////////////////////////////////////////////////////////
@@ -119,4 +121,4 @@ const vec4 planes[MAX_PLANES] =
 	...
 ```
 
-If we are unsure about what resources might be available for a function being defined, or having trouble debugging a certain event, we can always check the final generated file, found inside the "_/dumps_" folder.
+When unsure about what resources might be available for a function being defined, or simply having trouble debugging a certain event, we can always check the final generated file, found inside the "_/dumps_" folder.
