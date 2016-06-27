@@ -1,4 +1,4 @@
-**Description:** Tag that holds a file path of the event shader. This shader can be split in different files, in which case you can use multiple file tags to compose the final shader. The contents of every file are concatenated following the file tag order.
+**Description:** Tag that holds a path referencing a file belonging to an [emission](https://github.com/tiagoddinis/GParticles/wiki/emission-tag) or [update](https://github.com/tiagoddinis/GParticles/wiki/update-tag) event. All files referenced inside an event are concatenated by the their tag position (top to bottom) and appended to whatever is generated as the event [header](https://github.com/tiagoddinis/GParticles/wiki/Header-Generation).
 
 **Parent tag:** [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag), [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag)
 
@@ -11,10 +11,16 @@
 **Example:**
 
 ```xml
-1)  <file path="shaders/rocketEffect/rocketEmitter.comp" />
+1)	<emission ... >
+		<file path="modules/utilities.glsl" />
+		<file path="modules/emission.glsl" />
+		<file path="projects/virusPuddles/virusEmission.comp" />
+		<file path="templates/emissionMain.glsl" />
+	</emission>
 
 
-2)  <file path="shaders/rocketEffect/rocketEmitter1.comp" />
-    <file path="shaders/rocketEffect/rocketEmitter2.comp" />
+2)	<emission ... >
+		<file path="projects/virusPuddles/completeVirusEmission.comp" />
+	</emission>
 ```
 
