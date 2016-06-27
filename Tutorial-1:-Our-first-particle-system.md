@@ -62,6 +62,7 @@ All that is left for us to do now is setting the GParticles output window dimens
 
 ```c++
 GPDATA.setWindowDimensions(1024, 576);
+
 GPARTICLES.loadProject("projects/Tutorial_1/Tutorial_1.xml");
 
 while(!quit)
