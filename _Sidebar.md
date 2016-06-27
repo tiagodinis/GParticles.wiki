@@ -56,11 +56,6 @@
           <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag">override</a></li>
           <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/file-tag">file</a></li>
         </ul>
-        <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/collision-tag">collision</a></li>
-        <ul>
-          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag">override</a></li>
-          <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/file-tag">file</a></li>
-        </ul>
         <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/render-tag">render</a></li>
         <ul>
           <li><a href="https://github.com/tiagoddinis/ParticleSystem/wiki/override-tag">override</a></li>
