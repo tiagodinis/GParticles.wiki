@@ -1,4 +1,4 @@
-**Description:** Tag that holds the definition of an [unifom](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) to load. Uniforms work as global variables on the programs that process particle data, and have immutable value during the execution of one of such programs. If their initial component values are not set, they default to 0.
+**Description:** Tag that holds the definition of an [unifom](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#uniforms) to load. Uniforms work as global variables on the programs that process particle data, and have immutable value during the execution of one of such programs. If their initial component values are not set, they default to 0.
 
 **Parent tag:** [private](https://github.com/tiagoddinis/ParticleSystem/wiki/private-tag), [global](https://github.com/tiagoddinis/ParticleSystem/wiki/global-tag)
 
