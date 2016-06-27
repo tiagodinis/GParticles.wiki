@@ -10,7 +10,7 @@
 | path | string | render type asset file path (not required for point type)
 
 
-**Example:**
+**Examples:**
 
 ```xml
 1)	<rendertype type="point" />
