@@ -6,17 +6,19 @@
 
 | attribute | type | description
 |-----------|------|-------------
+| iterationStep | uint | specifies emission event iteration interval in milliseconds
 | prefab | string | [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/the-prefab-attribute)
 
 **Examples:**
 
 ```xml
-1)  <emission>
-      <override ... />
-      <file ... />
-    </emission>
+1)	<emission>
+		<override ... />
+		<file ... />
+		<file ... />
+	</emission>
 
 
-2)  <emission prefab="prefabs/emission/simpleEmissionPrefab.xml" />
+2)	<emission prefab="prefabs/emission/simpleEmissionPrefab.xml" />
 
 ```
