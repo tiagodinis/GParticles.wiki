@@ -70,6 +70,11 @@ const vec4 planes[MAX_PLANES] =
 	...
 ```
 
+On the render event. The
+The model matrix is constructed from the [properties](https://github.com/tiagoddinis/GParticles/wiki/position-tag), [rotation](https://github.com/tiagoddinis/GParticles/wiki/rotation-tag) and [scale](https://github.com/tiagoddinis/GParticles/wiki/scale-tag) tags located inside [properties](https://github.com/tiagoddinis/GParticles/wiki/properties-tag).
+The view matrix is provided from the application side to the `processParticles` function (as demonstrated in [Tutorial 1](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1%3A-Our-first-particle-system)).
+The projection matrix is instanciated every iteration based on the window dimensions stored on the GPDATA singleton (also referenced in [Tutorial 1](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1%3A-Our-first-particle-system)).
+
 **TODO: talk about render variable changes with example**
 
 When unsure about what resources might be available for a function being defined, or simply having trouble debugging a certain event, we can always check the final generated file, found inside the "_/dumps_" folder.
