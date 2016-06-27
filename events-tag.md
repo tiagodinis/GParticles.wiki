@@ -1,4 +1,4 @@
-**Description:** Tag that holds all the psystem events. An event is a processing step that composes the complete particle system iteration. Event processing order is emission -> update -> collision -> render.
+**Description:** Tag that holds all the psystem events. An event is a processing step that composes the complete particle system iteration. Event processing order is emission -> update -> render.
 
 **Parent tag:** [psystem](https://github.com/tiagoddinis/ParticleSystem/wiki/psystem-tag)
 
@@ -8,16 +8,23 @@
 |-----------|------|-------------
 | prefab | string | [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/the-prefab-attribute)
 
-**Example:**
+**Examples:**
 
 ```xml
-1)  <events>
-      <emission ... />
-      <update ... />
-      <collision ... />
-      <render ... />
-    </events>
+1)	<events>
+		<emission>
+			...
+		</emission>
+
+		<update>
+			...
+		</update>
+
+		<render>
+			...
+		</render>
+	</events>
 
 
-2)  <events prefab="prefabs/flockingBehaviour.xml">
+2)	<events prefab="prefabs/flockingBehaviour.xml">
 ```
