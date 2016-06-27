@@ -12,19 +12,18 @@
 **Examples:**
 
 ```xml
-1)  <psystem>
-      <override ... />
-      <override ... />
+1)	<psystem>
+		<override ... />
 
-      <properties>
-        ...
-      </properties>
+		<properties>
+			...
+		</properties>
 
-      <events>
-        ...
-      </events>
-    </psystem>
+		<events>
+			...
+		</events>
+	</psystem>
 
 
-2)  <psystem prefab='prefabs/psystem/virusPuddle.xml' />
+2)	<psystem prefab='prefabs/psystem/virusPuddle.xml' />
 ```
