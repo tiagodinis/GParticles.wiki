@@ -11,5 +11,5 @@
 **Example:**
 
 ```xml
-<geomfile path="projects/virusPuddles/puddleGeom.geom"/>
+<geomfile path="projects/virusPuddles/puddleGeom.geom" />
 ```
