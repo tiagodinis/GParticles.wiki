@@ -1,7 +1,5 @@
 [[GParticles Resources]]
 
-[[Header Generation]]
-
 [[The prefab attribute]]
 
 **Tutorials**
