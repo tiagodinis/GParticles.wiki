@@ -6,12 +6,13 @@ GP_Data is the class responsible for [resource](https://github.com/tiagoddinis/G
 
 ![Imgur](http://i.imgur.com/HyqUiQ2.png)
 
-GP_Systems has a singleton (referenced using `GPARTICLES`) that holds the previously loaded particle systems. It allows some operations on those particle systems, such as the pausing/resuming of their execution. 
+GP_Systems has a singleton (referenced using `GPARTICLES`) that holds the previously loaded particle systems. It allows some operations on those particle systems, such as the pausing/resuming of their execution and the loading of a project file can also be done through it.
 
-Image
+![Imgur](http://i.imgur.com/XEAhWk8.png)
 
-The particle system itself contains only data 
+The particle system itself contains its properties, and three shader programs: the emitter, updater and renderer.
 
+![Imgur](http://i.imgur.com/riXlhWn.png)
 
 The project loader simply loads an xml file with the particle systems configurations, processes that information and fills the two singletons with data.
 
