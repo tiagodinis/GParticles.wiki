@@ -17,4 +17,4 @@ The particle system itself contains its [properties](https://github.com/tiagoddi
 
 ![Imgur](http://i.imgur.com/riXlhWn.png)
 
-
+The shader programs hold the handle of their program object, namre references to the resources they require and some other auxiliary information, such as the last iteration time stamp or the particle system name. When its time for the execution of their program object, they install it, bind the required resources using the `GPDATA` singleton and call the executing function.
