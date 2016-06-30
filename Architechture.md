@@ -1,4 +1,4 @@
-GParticles is composed by 3 main components: the project loader, the systems singleton, and the data singleton.
+GParticles is composed by 3 main components: the data singleton, the systems singleton and the project loader,.
 
 ![Imgur](http://i.imgur.com/dZeHmsW.png)
 
