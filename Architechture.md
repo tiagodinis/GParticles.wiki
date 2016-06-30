@@ -1,4 +1,4 @@
-GParticles is composed by 3 main components: the data singleton, the systems singleton and the project loader,.
+GParticles is composed by 3 main components: the data singleton, the systems singleton and the project loader. The project loader simply loads an xml file with the particle systems configurations, processes that information and fills the two singletons with data.
 
 ![Imgur](http://i.imgur.com/dZeHmsW.png)
 
@@ -11,12 +11,10 @@ GP_Systems has a singleton (referenced using `GPARTICLES`) that holds the previo
 ![Imgur](http://i.imgur.com/XEAhWk8.png)
 
 The particle system itself contains its [properties](https://github.com/tiagoddinis/GParticles/wiki/properties-tag), and three shader programs, tasked with the processing of particle data with a specific goal:
-* emitter: initializes the values of the required particle data;
-* updater: alters particle data according with the given instructions;
-* renderer: specializes in drawing the particle data representation on screen;
+* **emitter:** controls when new particles are instantiated and initializes the values of their required data components;
+* **updater:** alters particle data according with the given instructions. It's also the program that tests for collisions and "knows" when a particle should be killed;
+* **renderer:** specializes in drawing the particle data representation on screen;
 
 ![Imgur](http://i.imgur.com/riXlhWn.png)
-
-The project loader simply loads an xml file with the particle systems configurations, processes that information and fills the two singletons with data.
 
 
