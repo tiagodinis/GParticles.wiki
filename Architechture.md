@@ -10,7 +10,10 @@ GP_Systems has a singleton (referenced using `GPARTICLES`) that holds the previo
 
 ![Imgur](http://i.imgur.com/XEAhWk8.png)
 
-The particle system itself contains its properties, and three shader programs: the emitter, updater and renderer.
+The particle system itself contains its [properties](https://github.com/tiagoddinis/GParticles/wiki/properties-tag), and three shader programs, tasked with the processing of particle data with a specific goal:
+* emitter: initializes the values of the required particle data;
+* updater: alters particle data according with the given instructions;
+* renderer: specializes in drawing the particle data representation on screen;
 
 ![Imgur](http://i.imgur.com/riXlhWn.png)
 
