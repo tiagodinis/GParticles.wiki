@@ -8,7 +8,7 @@ After making a copy of the "/_Tutorial_3_" folder in the same directory and chan
 </colliders>
 ```
 
-Notice we defined our floor with a [static] tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" reference to "_updateCollisionMain.glsl_", so we use a template file that includes the generic collision logic - every particle is tested against every primitive, and the appropriate collider function is called if there was a collision. We also need to reference the file with our collision functions, "_collision.glsl_".
+Notice we defined our floor with a [static](https://github.com/tiagoddinis/GParticles/wiki/static-tag) tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" reference to "_updateCollisionMain.glsl_", so we use a template file that includes the generic collision logic - every particle is tested against every primitive, and the appropriate collider function is called if there was a collision. We also need to reference the file with our collision functions, "_collision.glsl_".
 
 ```xml
 <update>
@@ -53,7 +53,7 @@ We just set our particle position to the point of collision and change their vel
 
 **TODO: result gif**
 
-Now, this is all really nice, but you'd be fooling yourself if you thought colliders can only be used to simulate physical collisions. We can use them as triggers or effect volumes for example, setting in motion certain processing operations while particles remain inside the collider volume. We'll explore this by adding a new [static] sphere collider and have particles change color while inside it.
+Now, this is all really nice, but you'd be fooling yourself if you thought colliders can only be used to simulate physical collisions. We can use them as triggers or effect volumes for example, setting in motion certain processing operations while particles remain inside the collider volume. We'll explore this by adding a new [static](https://github.com/tiagoddinis/GParticles/wiki/static-tag) sphere collider and have particles change color while inside it.
 
 ```xml
 <colliders>
