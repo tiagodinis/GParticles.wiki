@@ -1,4 +1,15 @@
-GParticles allows extensibility at different abstraction levels.
+GParticles allows extensibility at three different abstraction levels.
+
+The first level is the xml definition file. There, we can alter the project configurations, [resource](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) values and, using [prefab attributes](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), quickly change between sets of particle system data and behaviour logic. This level of control, however, is dependent on previously developed implementations, and usually limits itself to small changes on particle properties (color, speed, lifetimes, ...) and to the choice of logic presets (e.g., switching a particle system emission primitive from cone to sphere). Even so, this level of control is useful for prototyping particle systems, setting their base configuration and tweaking implementation exposed variables.
+
+The second level are the event functions.
+
+
+### Level 2: event functions
+writing the event functions logic
+
+### Level 3: Templates and Modules
+
 
 
 ## change xml variables, add more stuff (GParticles resources) and alter them in application side
