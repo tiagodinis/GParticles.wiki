@@ -32,7 +32,7 @@ With the loading of a project, GParticles generates automatically all the requir
 </project>
 ```
 
-**Example file:** final puddle update event shader, found inside "_/dumps_" as "_puddle_update_compute.glsl_"
+**Example file:** final puddle update event shader, found inside "_/App/dumps_" as "_puddle_update_compute.glsl_"
 ```c++
 	...
 
