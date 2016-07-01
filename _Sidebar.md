@@ -6,6 +6,8 @@
 
 [[The prefab attribute]]
 
+[[Extensibility]]
+
 **Tutorials**
 
 [[Tutorial 1: Our first particle system]]
