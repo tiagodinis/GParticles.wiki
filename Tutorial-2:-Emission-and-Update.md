@@ -7,7 +7,7 @@ Starting with the update event, we create a file named "_update.glsl_" with an e
 void update(){}
 ```
 
-Then, we reference it in "_Tutorial_2.xml_" alongside another file named "_updateMain.glsl_". This file is stored in the "_/templates_" folder and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our `update` function.
+Then, we reference it in "_Tutorial_2.xml_" alongside another file named "_updateMain.glsl_". This file is stored in "_App/templates_" and contains the boilerplate logic of the update event, which, in 99% of cases, won't require any change. Just know that it will be "updateMain.glsl" that will call our `update` function.
 
 ```xml
 <update>
@@ -28,7 +28,7 @@ void update()
 
 Here, we are accessing the particle positions buffer with gid, the current particle global invocation ID, and decreasing its y component by 1 * @deltaTime. deltaTime is a float variable that stores the elapsed time in milliseconds since the previous iteration and is used to guarantee frame independent data processing. In this case, we are decreasing the y component by 1 unit/second, so if 20 milliseconds have passed since the last iteration, we'll only decrease y by 0.02 at this point.
 
-The @ character is used in GParticles as a generic, easy way to reference [instance resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance). When loading a project and all its accompanying files, every @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag has "simple" as its value, `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required [instance resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance).
+The @ character is used in GParticles as a generic, easy way to reference [instance resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance). When loading a project and all its accompanying files, every @ will be replaced by the corresponding name of the particle system. In this tutorial, since the name attribute on the psystem tag has "simple" as its value, `@positions[gid].y -= 1 * @deltaTime` is the same as writing `simple_positions[gid].y -= 1 * simple_deltaTime`. Another advantage of using @s is the ability to reuse logic code. Files on the "_App/templates_" folder make use of the @ character so they can be referenced by different particle systems, so long as these systems provide the required [instance resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources#instance).
 
 If you want to learn more about how resources are handled in GParticles, be sure to check the [GParticles Resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) and [Header Generation](https://github.com/tiagoddinis/GParticles/wiki/Header-Generation) pages.
 
