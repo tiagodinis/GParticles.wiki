@@ -8,18 +8,7 @@ Starting from the "_/App_" folder location, we create another folder named "_/pr
 </project>
 ```
 
-Most of the time, we'll define our project resources using a prefab, since they rarely change between particle systems and its just so easy. Even so, keep in mind that we are able to add more resources on top of the ones we referenced in the prefab file. Say, if we wanted another buffer that stored the number of particle neighbours inside a limited radius we could do:
-
-```xml
-<project>
-	<resources prefab="prefabs/resources/defaultResources.xml">
-		<uniform name="neighbourRadius" type="float" value=5 />
-		<buffer name="neighboursInRadius" elements=512 type="float" />
-	</resources>
-</project>
-```
-
-The [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute) page has some more examples of this functionality. 
+Most of the time, we'll define our project resources using a prefab, since they rarely change between particle systems and its just so easy. Even so, keep in mind that we are able to add more resources on top of the ones we referenced in the prefab file. The [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute) page has some examples of this functionality. 
 
 The next step is defining the particle system itself. We add a [psystem](https://github.com/tiagoddinis/ParticleSystem/wiki/psystem-tag) tag with a name attribute, and two other required tags inside it: [properties](https://github.com/tiagoddinis/ParticleSystem/wiki/properties-tag) and [events](https://github.com/tiagoddinis/ParticleSystem/wiki/events-tag). 
 
