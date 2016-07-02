@@ -2,7 +2,19 @@ GParticles allows extensibility at different abstraction levels.
 
 The first level is the xml definition file. There, we can alter the project configurations, [resource](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) values and quickly change between sets of particle system data and behaviour logic, using [prefab attributes](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). This level of control, however, is dependent on previously developed implementations, and usually limits itself to small changes on particle properties (color, speed, lifetime, ...) and to the choice of logic presets (e.g., switching a particle system emission primitive from cone to sphere). Even so, this level of control is useful for prototyping particle systems, setting their base configuration and tweaking implementation exposed variables.
 
-The next level of exetensibility are the event function files, which hold the implementation of functions called by templates. Templates are files that contain commonly reused logic between projects. Currently, GParticles provides the following templates:
+The next level of exetensibility are the event function files. , which hold the implementation.
+
+Modules are files that contain a bunch of functions, usually related to specific tasks, that are mostly independent between them. This means that, unlike what tends to happen with templates, they are not a cohesive logic constructs. So far, these are the available modules:
+
+FUNCTIONS ARE COMMENTED AND ARE EASY TO UNDERSTAND
+
+* utilities.glsl: random number generation, construction of rotation matrixes and 3D spaces;
+* emission.glsl: helper functions for data initialization (emission primitives and initial velocity);
+* billboard.glsl: billboard creation and manipulation (stretching, change in orientation, ...);
+
+It is important to note that some modules have dependencies (example: billboard.glsl requires utilities.glsl is included first).
+
+These functions are called by templates, files that contain event logic, commonly reused between projects. Templates can be considered the final level in terms of user controlled extensibility, allowing us to have full control on how an event operates. Currently, GParticles provides the following templates:
 
 **emissionMain.glsl:** controls if a new particle could be emitted, taking into account the max number of particles allowed on the system and to be created per iteration.
 
@@ -140,14 +152,6 @@ void main()
 ```
 Every template showcased uses some [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_prefabs/resources/defaultResources.xml_" [prefab](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). So beware when altering or simply not using that file, as it might very well break the normal execution of a template.
 
-Modules are files that contain a bunch of functions, usually related to specific tasks, that are mostly independent between them. This means that, unlike what tends to happen with templates, they are not a cohesive logic constructs. So far, these are the available modules:
-
-FUNCTIONS ARE COMMENTED AND ARE EASY TO UNDERSTAND
-
-* utilities.glsl: random number generation, construction of rotation matrixes and 3D spaces;
-* emission.glsl: helper functions for data initialization (emission primitives and initial velocity);
-* billboard.glsl: billboard creation and manipulation (stretching, change in orientation, ...);
-
-It is important to note that some modules have dependencies (example: billboard.glsl requires utilities.glsl is included first).
+Also note that, although we are free to do so, no tutorial or demo provided in GParticles required template changes.
 
 In reality, modules and templates are files like any other. They are composed into the final shader and are not required to work like it was described above. However, this distribution of tasks can be a very useful convetion to follow while we learn GParticles. Also note that the order these files are referenced on the project definition file should be: Modules -> Event function files -> Templates;
