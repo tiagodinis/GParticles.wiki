@@ -38,7 +38,7 @@ void main()
 }
 ```
 
-* **updateMain.glsl:** ages particles, checks if they have just died, decrementing the aliveParticles atomic in that case, or calling the update function (to be defined on a separate file) if the particle is still alive.
+* **updateMain.glsl:** ages particles, decrementing the aliveParticles atomic if they have just died, otherwise calling the update function, to be defined on a separate file.
 
 ```c++
 void main()
