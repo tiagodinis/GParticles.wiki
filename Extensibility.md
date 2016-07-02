@@ -36,9 +36,7 @@ void main()
 }
 ```
 
-updateCollisionMain.glsl: works the exact same way as **updateMain.glsl** but, in the event the particle is alive, a new function, `collision` is called after `update`. `collision` tests every particle against the collider primitives defined on the xml project definition, calling the corresponding functions if that is the case.
-
-HEADER GENERATION FOR PRIMITIVES
+**updateCollisionMain.glsl:** works the exact same way as **updateMain.glsl** but, in the event the particle is alive, a new function, `collision` is called after `update`. `collision` tests every particle against collider primitives defined on the xml project definition ([automatically generated](https://github.com/tiagoddinis/GParticles/wiki/Header-Generation) on the shader header), calling the corresponding functions if that is the case.
 
 ```c++
 void collision()
