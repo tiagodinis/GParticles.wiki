@@ -1,16 +1,16 @@
 GParticles allows extensibility at different abstraction levels.
 
-The first level is the xml project definition file. There, we can alter the project configurations, [resource](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) values and quickly change between sets of particle system data and behaviour logic, using [prefab attributes](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). This level of control, however, is dependent on previously developed implementations, and usually limits itself to small changes on particle properties (color, speed, lifetime, ...) and to the choice of logic presets (e.g., switching a particle system emission primitive from cone to sphere). Even so, this level of control is useful for prototyping particle systems, setting their base configuration and tweaking implementation exposed variables.
+The first level is the xml project definition file. There, we can alter project configurations, [resource](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) values and quickly change between sets of particle system data and behaviour logic, using [prefab attributes](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). This level of control, however, is dependent on previously developed implementations, and usually limits itself to small changes on particle properties (color, speed, lifetime, ...) and to the choice of logic presets (e.g., switching a particle system emission primitive from cone to sphere). Even so, this level of control is useful for prototyping particle systems, setting their base configuration and tweaking implementation exposed variables.
 
 The next level of extensibility are the event function files. These define how the operations applied to particles during the execution of a certain event should occur. Sometimes they use auxiliary functions that belong to modules, files with a set of independent functions, related to specific tasks. So far, these are the available modules and the tasks they provide functionality for:
 
 * **utilities.glsl:** random number generation, construction of rotation matrixes and 3D spaces;
 * **emission.glsl:** helper functions for data initialization (emission primitives, initial velocity, ...);
-* **billboard.glsl:** billboard creation and manipulation (stretching, change in orientation, ...);
+* **billboard.glsl:** billboard creation and manipulation (stretching, orientation, ...);
 
 We can find these modules on the "_/App/modules_" folder with their functions commented out and indications of what they do. Some of those modules have dependencies indicated at the beggining of their file (example: billboard.glsl requires utilities.glsl is included first).
 
-The event functions are called by templates, files that contain generic event logic, commonly reused between projects. Templates can be considered the final level of user controlled extensibility, giving us full control on what an event is and how it operates. Even though templates might be composed of multiple functions, unlike what happens with modules, they call each other and work as a cohesive logic construct. Currently, GParticles provides the following templates:
+The event functions are then called by templates, files that contain generic event logic, commonly reused between projects. Templates can be considered the final level of user controlled extensibility, giving us full control on what an event is and how it operates. Even though templates might be composed of multiple functions, unlike what happens with modules, they rely on each other functionality and work as a cohesive logic construct. Currently, GParticles provides four different templates, found in "_App/templates_":
 
 * **emissionMain.glsl:** manages and limits particle emission, taking into account the maximum number of particles the system allows and the number of particle to be emitted per iteration.
 
@@ -36,7 +36,7 @@ void main()
 }
 ```
 
-* **updateMain.glsl:** ages particles, decrementing the aliveParticles atomic if they have just died, otherwise calling the update function, to be defined on a separate file.
+* **updateMain.glsl:** ages particles, decrementing the aliveParticles atomic if they have just died, otherwise calling the `update` function, to be defined on a separate file.
 
 ```c++
 void main()
@@ -61,7 +61,7 @@ void main()
 }
 ```
 
-* **updateCollisionMain.glsl:** works the exact same way as **updateMain.glsl** but, in the event the particle is alive, a new function, `collision` is called after `update`. `collision` tests every particle against collider primitives defined on the xml project definition ([automatically generated](https://github.com/tiagoddinis/GParticles/wiki/Header-Generation) on the shader header), calling the corresponding functions if that is the case.
+* **updateCollisionMain.glsl:** works the exact same way as **updateMain.glsl** but, if the particle is currently alive, a new function, `collision`, is called after `update`. `collision` tests every particle against collider primitives defined on the xml project definition ([automatically generated](https://github.com/tiagoddinis/GParticles/wiki/Header-Generation) on the shader header), calling the corresponding functions in case of collisions.
 
 ```c++
 void collision()
@@ -146,6 +146,6 @@ void main()
     EndPrimitive();
 }  
 ```
-Every showcased template uses some of the [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_App/prefabs/resources/defaultResources.xml_" file, so beware that altering its configurations (or simply not using it) will likely break the normal execution of a template. We are free to change or add new templates, but no tutorial or demo provided in GParticles required this.
+Every showcased template uses some of the [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_App/prefabs/resources/defaultResources.xml_", so beware that altering its configurations (or simply not using it) will likely break the normal execution of a template. We are free to change or add new templates, but no tutorial or demo provided in GParticles required this.
 
-In reality, modules and templates are files like any other. They are composed into the final shader and are not required to work as was described above. However, this distribution of tasks can be a very useful convetion to follow while we learn GParticles. Also note that the order these files are referenced on the project definition file should be: Modules -> Event function files -> Templates;
+It is also interesting to note that, in reality, modules and templates are files like any other. They are composed into the final shader and are not required to work as was described above. However, this distribution of tasks can be a very useful convetion to follow while learning GParticles. In that case, the order in which these file types are referenced on the project definition file should be: Modules -> Event function files -> Templates;
