@@ -148,7 +148,7 @@ void main()
     EndPrimitive();
 }  
 ```
-Every template showcased uses some [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_prefabs/resources/defaultResources.xml_" [prefab](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). So beware when altering or simply not using that file, as it might very well break the normal execution of a template.
+Every showcased template uses some of the [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_App/prefabs/resources/defaultResources.xml_" file. Beware that altering its configurations or simply not using it will likely break the normal execution of a template. We can however make our own templates, that are not dependent on those [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources).
 
 Also note that, although we are free to do so, no tutorial or demo provided in GParticles required template changes.
 
