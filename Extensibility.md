@@ -5,7 +5,7 @@ The first level is the xml project definition file. There, we can alter the proj
 The next level of extensibility are the event function files. These define how the operations that should be applied to particles during the execution of a certain event occur. Sometimes they use auxiliary functions belonging to modules, which are files that contain a set of functions related to specific tasks and that are mostly independent between them. So far, these are the available modules:
 
 * **utilities.glsl:** random number generation, construction of rotation matrixes and 3D spaces;
-* **emission.glsl:** helper functions for data initialization (emission primitives and initial velocity);
+* **emission.glsl:** helper functions for data initialization (emission primitives, initial velocity, ...);
 * **billboard.glsl:** billboard creation and manipulation (stretching, change in orientation, ...);
 
 We can find these modules at the "_/App/modules_" folder. Their functions are commented out and indicate what they do. It is important to note that some modules have dependencies (example: billboard.glsl requires utilities.glsl is included first), which are indicated at the beggining of the file.
