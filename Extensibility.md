@@ -12,9 +12,9 @@ We can find these modules at the "_/App/modules_" folder. Their functions are co
 
 As a final note regarding modules, realize that some modules have dependencies, which are indicated at the beggining of their file (example: billboard.glsl requires utilities.glsl is included first).
 
-The event functions are called by templates, files that contain generic event logic, commonly reused between projects. Templates can be considered the final level of user controlled extensibility, giving us full control on what an event is and how it operates. Even though templates might be composed of multiple functions, unlike what happens with modules, they are meant use each other and work as a cohesive logic construct. Currently, GParticles provides the following templates:
+The event functions are called by templates, files that contain generic event logic, commonly reused between projects. Templates can be considered the final level of user controlled extensibility, giving us full control on what an event is and how it operates. Even though templates might be composed of multiple functions, unlike what happens with modules, they call each other and work as a cohesive logic construct. Currently, GParticles provides the following templates:
 
-* **emissionMain.glsl:** controls if a new particle could be emitted, taking into account the max number of particles allowed on the system and to be created per iteration.
+* **emissionMain.glsl:** manages and limits particle emission, taking into account the maximum number of particles that both the system allows and that can be emitted per iteration.
 
 ```c++
 void main()
