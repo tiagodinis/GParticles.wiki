@@ -2,14 +2,31 @@ GParticles allows extensibility at different abstraction levels.
 
 The first level is the xml definition file. There, we can alter the project configurations, [resource](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) values and quickly change between sets of particle system data and behaviour logic, using [prefab attributes](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). This level of control, however, is dependent on previously developed implementations, and usually limits itself to small changes on particle properties (color, speed, lifetime, ...) and to the choice of logic presets (e.g., switching a particle system emission primitive from cone to sphere). Even so, this level of control is useful for prototyping particle systems, setting their base configuration and tweaking implementation exposed variables.
 
-The next level of exetensibility are the event function files, which hold the implementation of functions called by templates. 
+The next level of exetensibility are the event function files, which hold the implementation of functions called by templates. Templates are files that contain commonly reused logic between projects. Currently, GParticles provides the following templates:
 
-With event functions it's possible to customize . These functions are called from
+**emissionMain.glsl:** controls if a new particle could be emitted, taking into account the max number of particles allowed on the system and to be created per iteration.
 
+```c++
+void main()
+{
+	// if maxParticles limit has been reached
+	if (atomicCounter(@aliveParticles) >= @maxParticles)
+		return;
 
-Templates are files that contain commonly reused logic between projects. Lets take a look at these files:
+	// if particle dead at this index, another might be allowed to be emitted
+	if (@lifetimes[gid] <= 0)
+	{
+		// if max number of particles to be emitted on current iteration has
+		// not been reached, call emission and emit a new particle
+		if (atomicCounterIncrement(@emissionAttempts) < @toCreate)
+		{
+			atomicCounterIncrement(@aliveParticles);
 
-emissionMain.glsl:
+			emission();
+		}
+	}
+}
+```
 
 **updateMain.glsl:** ages particles, checks if they have just died, decrementing the aliveParticles atomic in that case, or calling the update function (to be defined on a separate file) if the particle is still alive.
 
@@ -91,10 +108,37 @@ void main()
 }
 ```
 
-billboardMain.glsl:
+**billboardMain.glsl:** calls the `transform` function, defined by us, that returns an array with four `vec4` elements representing the billboard quad corrdinates. These coordinates are then offsetted by the particle origin position and projected to screen space. The quad texture coordinates are also set.
 
+```c++
+layout(points) in;
+layout(triangle_strip, max_vertices=4) out;
 
-Every template showcased uses some [resources] described on the defaultResources.xml prefab. So beware when altering or simply not using that file, as it might very well break the normal execution of a template.
+void main()
+{	
+    vec4 quad[4] = transform();
+
+    // generate final vertex positions
+    gl_Position = projection * (gl_in[0].gl_Position + quad[0]);
+    @texCoordsG = vec2(0,0);
+    EmitVertex();
+
+    gl_Position = projection * (gl_in[0].gl_Position + quad[1]);
+    @texCoordsG = vec2(0,1);
+    EmitVertex();
+
+    gl_Position = projection * (gl_in[0].gl_Position + quad[2]);
+    @texCoordsG = vec2(1,0);
+    EmitVertex();
+
+    gl_Position = projection * (gl_in[0].gl_Position + quad[3]);
+    @texCoordsG = vec2(1,1);
+    EmitVertex();
+
+    EndPrimitive();
+}  
+```
+Every template showcased uses some [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_prefabs/resources/defaultResources.xml_" [prefab](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). So beware when altering or simply not using that file, as it might very well break the normal execution of a template.
 
 Modules are files that contain a bunch of functions, usually related to specific tasks, that are mostly independent between them. This means that, unlike what tends to happen with templates, they are not a cohesive logic constructs. So far, these are the available modules:
 
