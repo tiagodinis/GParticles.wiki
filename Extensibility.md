@@ -148,8 +148,6 @@ void main()
     EndPrimitive();
 }  
 ```
-Every showcased template uses some of the [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_App/prefabs/resources/defaultResources.xml_" file. Beware that altering its configurations or simply not using it will likely break the normal execution of a template. We can however make our own templates, that are not dependent on those [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources).
+Every showcased template uses some of the [resources](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) described on the "_App/prefabs/resources/defaultResources.xml_" file, so beware that altering its configurations (or simply not using it) will likely break the normal execution of a template. We are free to change or add new templates, but no tutorial or demo provided in GParticles required this.
 
-Also note that, although we are free to do so, no tutorial or demo provided in GParticles required template changes.
-
-In reality, modules and templates are files like any other. They are composed into the final shader and are not required to work like it was described above. However, this distribution of tasks can be a very useful convetion to follow while we learn GParticles. Also note that the order these files are referenced on the project definition file should be: Modules -> Event function files -> Templates;
+In reality, modules and templates are files like any other. They are composed into the final shader and are not required to work as was described above. However, this distribution of tasks can be a very useful convetion to follow while we learn GParticles. Also note that the order these files are referenced on the project definition file should be: Modules -> Event function files -> Templates;
