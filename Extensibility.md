@@ -75,7 +75,8 @@ void collision()
 			vec3 normal = normalize(-plane.xyz);
 			// collisionPoint obtained by backtracking from the current position
 			// by the velocity direction with the distance to plane as magnitude
-			vec3 collisionPoint = @positions[gid].xyz + normalize(@velocities[gid].xyz) * currentDist;
+			vec3 collisionPoint = @positions[gid].xyz;
+			collisionPoint += normalize(@velocities[gid].xyz) * currentDist;
 
 			planeCollision(plane, collisionPoint, normal, currentDist);
 		}
