@@ -64,6 +64,8 @@ while(!quit)
 }
 ```
 
+Running the project we should be able to see something like this:
+
 ![](http://i.imgur.com/b6CUAC0.gif)
 
 There you go, [easy](https://www.youtube.com/watch?v=dQiZ-ElseyM&feature=youtu.be&t=2m02s) like sunday morning.
