@@ -1,6 +1,6 @@
 Tutorial 4 covers how we can make particles interact with the world with collision detection. Here's our goal: create a system whose particles fall into the ground and bounce from it with decreased velocity.
 
-After making a copy of the "/_Tutorial_3_" folder in the same directory and changing every reference to "Tutorial_4", we open the project xml file and define our colliders. Colliders are the primitives that we'll test particles against for collision. Lets start by adding a floor to our scene with the [colliders] tag, inside [psystem], right below our maxParticles uniform override, for example.
+After making a copy of the "/_Tutorial_3_" folder in the same directory and changing every reference to "Tutorial_4", we open the project xml file and define our colliders. Colliders are the primitives that we'll test particles against for collision. Lets start by adding a floor to our scene with the [colliders](https://github.com/tiagoddinis/GParticles/wiki/colliders-tag) tag, inside [psystem](https://github.com/tiagoddinis/GParticles/wiki/psystem-tag), right below our maxParticles uniform override, for example.
 
 ```xml
 <colliders>
@@ -8,7 +8,7 @@ After making a copy of the "/_Tutorial_3_" folder in the same directory and chan
 </colliders>
 ```
 
-Notice we defined our floor with a [static](https://github.com/tiagoddinis/GParticles/wiki/static-tag) tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" reference to "_updateCollisionMain.glsl_", so we use a template file that includes the generic collision logic - every particle is tested against every primitive, and the appropriate collider function is called if there was a collision. We also need to reference the file with our collision functions, "_collision.glsl_".
+Notice we defined our floor with a [static](https://github.com/tiagoddinis/GParticles/wiki/static-tag) tag, since our collider will never change position (only this collider type is supported as of right now). Now, we need to change our "_updateMain.glsl_" reference to "_updateCollisionMain.glsl_", so we use a template file that includes the generic collision logic - every particle is tested against every primitive, and the appropriate collider function is called if there is a collision. We also need to reference the file with our collision functions, "_collision.glsl_".
 
 ```xml
 <update>
@@ -40,9 +40,9 @@ void update()
 Next, we move on to the "_collision.glsl_" file. The new template being referenced calls two functions: `sphereCollision` and `planeCollision`. Even if we only use one type of primitve, meaning the other function is never called, we still have to provide its definition. With that in mind, we define these functions like so:
 
 ```c++
-void sphereCollision(){}
+void sphereCollision(vec4 sphere, vec3 collisionPoint, vec3 normal){}
 
-void planeCollision()
+void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance)
 {
 	@positions[gid].xyz = collisionPoint;
 	@velocities[gid].xyz = reflect(@velocities[gid].xyz, normal) * 0.85;
