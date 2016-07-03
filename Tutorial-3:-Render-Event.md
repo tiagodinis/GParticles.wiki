@@ -66,7 +66,7 @@ Let's also change the maxParticles uniform override to 2, so we can see what's g
 ```xml
 <override type="uniform" name="maxParticles" value=2 />
 ```
-![](http://tiagodinis.imgur.com/all/)
+![](http://i.imgur.com/i7lcvSN.gif)
 
 What a sight.
 
