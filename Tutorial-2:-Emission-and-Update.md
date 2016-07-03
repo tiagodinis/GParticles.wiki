@@ -108,7 +108,7 @@ void update()
 }
 ```
 
-![](http://i.imgur.com/m5BwtlS.gif)
+![](http://i.imgur.com/JTgrsMX.gif)
 
 Oh, snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off, in the beginning of the tutorial, were hiding this very same functionality. Good. We are ready for [Tutorial 3](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-3%3A-Render-Event), where we explore how to render particles in ways different than boring points.
 
