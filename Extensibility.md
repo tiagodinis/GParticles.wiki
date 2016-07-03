@@ -2,7 +2,7 @@ GParticles allows extensibility at different abstraction levels.
 
 The first level is the xml project definition file. There, we can alter project configurations, [resource](https://github.com/tiagoddinis/GParticles/wiki/GParticles-Resources) values and quickly change between sets of particle system data and behaviour logic, using [prefab attributes](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute). This level of control, however, is dependent on previously developed implementations, and usually limits itself to small changes on particle properties (color, speed, lifetime, ...) and to the choice of logic presets (e.g., switching a particle system emission primitive from cone to sphere). Even so, this level of control is useful for prototyping particle systems, setting their base configuration and tweaking implementation exposed variables.
 
-The next level of extensibility are the event function files. These define how the operations applied to particles during the execution of a certain event should occur. Sometimes they use auxiliary functions that belong to modules, files with a set of independent functions, related to specific tasks. So far, these are the available modules and the tasks they provide functionality for:
+<a name="modules"/>The next level of extensibility are the event function files. These define how the operations applied to particles during the execution of a certain event should occur. Sometimes they use auxiliary functions that belong to modules, files with a set of independent functions, related to specific tasks. So far, these are the available modules and the tasks they provide functionality for:
 
 * **utilities.glsl:** random number generation, construction of rotation matrixes and 3D spaces;
 * **emission.glsl:** helper functions for data initialization (emission primitives, initial velocity, ...);
@@ -10,7 +10,7 @@ The next level of extensibility are the event function files. These define how t
 
 We can find these modules on the "_/App/modules_" folder with their functions commented out and indications of what they do. Some of those modules have dependencies indicated at the beggining of their file (example: billboard.glsl requires utilities.glsl is included first).
 
-The event functions are then called by templates, files that contain generic event logic, commonly reused between projects. Templates can be considered the final level of user controlled extensibility, giving us full control on what an event is and how it operates. Even though templates might be composed of multiple functions, unlike what happens with modules, they rely on each other functionality and work as a cohesive logic construct. Currently, GParticles provides four different templates, found in "_App/templates_":
+<a name="templates"/>The event functions are then called by templates, files that contain generic event logic, commonly reused between projects. Templates can be considered the final level of user controlled extensibility, giving us full control on what an event is and how it operates. Even though templates might be composed of multiple functions, unlike what happens with modules, they rely on each other functionality and work as a cohesive logic construct. Currently, GParticles provides four different templates, found in "_App/templates_":
 
 * **emissionMain.glsl:** manages and limits particle emission, taking into account the maximum number of particles the system allows and the number of particle to be emitted per iteration.
 
