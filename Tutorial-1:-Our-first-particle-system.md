@@ -1,4 +1,4 @@
-In this tutorial, we'll learn how to set up a simple particle system with GParticles. Note it is assumed the GParticles repo has just been downloaded and had no prior change before this tutorial.
+In this tutorial, we'll learn how to set up a simple particle system with GParticles. It's assumed the GParticles repo has just been downloaded and had no prior change before this tutorial.
 
 Starting from the "_/App_" folder location, we create another folder named "_/projects/Tutorial_1_" and, inside it, the project definition file, which we'll name "_Tutorial_1.xml_". After opening the file, we add a [project](https://github.com/tiagoddinis/ParticleSystem/wiki/project-tag) and [resources](https://github.com/tiagoddinis/ParticleSystem/wiki/resources-tag) tag, required in every GParticles project. Since we are making a basic particle system, we'll use [the prefab attribute](https://github.com/tiagoddinis/ParticleSystem/wiki/The-prefab-attribute) to reference a file that holds the [default resources](https://github.com/tiagoddinis/GParticles/wiki/Resources) like so:
 
@@ -64,7 +64,7 @@ while(!quit)
 }
 ```
 
-**TODO: Result gif**
+![](http://i.imgur.com/b6CUAC0.gifv)
 
 There you go, [easy](https://www.youtube.com/watch?v=dQiZ-ElseyM&feature=youtu.be&t=2m02s) like sunday morning.
 If, however, you were unable to get the same result, be sure to take a look at the final xml file [here](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1-Final-XML-File).
