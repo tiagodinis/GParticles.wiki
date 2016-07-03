@@ -1,4 +1,4 @@
-In this tutorial, we'll explore the emission and update events, and see how they affect our particles behaviour.
+In this tutorial, we'll explore the emission and update events, and see how they affect our particles behavior.
 
 We start by creating a new copy of our "_/Tutorial_1_" folder in the same directory, naming it "_/Tutorial_2_". We also change the name of the project definition file to "_Tutorial_2.xml_". In this file, we'll keep every configuration from [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) apart from the prefab attributes being used in the [emission](https://github.com/tiagoddinis/ParticleSystem/wiki/emission-tag) and [update](https://github.com/tiagoddinis/ParticleSystem/wiki/update-tag) tags. Instead, we are going to define event functions in files that will later be referenced on the corresponding event tags. These files use the glsl [syntax](http://wiki.lwjgl.org/wiki/GLSL_Tutorial:_Syntax), so I recommend you get a hold of a text editor that supports glsl syntax highlighting (such as [Sublime text](https://www.sublimetext.com/) or [Notepad++](https://notepad-plus-plus.org/)), if you don't already.
 
@@ -35,7 +35,7 @@ If we run the project we should have the following effect:
 
 ![](http://i.imgur.com/0SSILrc.gif)
 
-Now lets try and add some randomness to the particles movement. For this, we can use the "_utilities.glsl_" [module](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules) that already provides us with the required functionality.
+Now let's try and add some randomness to the particles movement. For this, we can use the "_utilities.glsl_" [module](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules) that already provides us with the required functionality.
 
 ```xml
 <update>
@@ -60,7 +60,7 @@ void update()
 
 ![](http://i.imgur.com/Qyj2gPJ.gif)
 
-Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event, we are going to use the "_utilities.glsl_" and "_emission.glsl_" [modules](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules), and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
+Great! Now let's work with the emission event. This event operates in a very similar way as the update event, but it's commonly used to initialize particle data values. For this event, we are going to use the "_utilities.glsl_" and "_emission.glsl_" [modules](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules), and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
 
 ```xml
 <emission>
@@ -73,7 +73,7 @@ Great! Now lets work with the emission event. This event operates in a very simi
 </emission>
 ```
 
-You can also see we used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "_emissionMain.glsl_" requirement that you must define everytime you use this template.
+You can also see we used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know it's an "_emissionMain.glsl_" requirement that you must define every time you use this template.
 
 On the `emission` function we create green particles that live for 5 seconds and have their positions stacked along the y axis:
 
@@ -110,7 +110,7 @@ void update()
 
 ![](http://i.imgur.com/m5BwtlS.gif)
 
-Oh, snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in the beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
+Oh, snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off, in the beginning of the tutorial, were hiding this very same functionality. Good. We are ready for [Tutorial 3](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-3%3A-Render-Event), where we explore how to render particles in ways different than boring points.
 
 ---
 **Exercises:**
