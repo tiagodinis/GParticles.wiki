@@ -35,7 +35,7 @@ If we run the project we should have the following effect:
 
 ![](http://i.imgur.com/0SSILrc.gif)
 
-Now lets try and add some randomness to the particles movement. For this, we can use the "_utilities.glsl_" module that already provides us with the required functionality.
+Now lets try and add some randomness to the particles movement. For this, we can use the "_utilities.glsl_" [module](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules) that already provides us with the required functionality.
 
 ```xml
 <update>
@@ -60,7 +60,7 @@ void update()
 
 ![](http://i.imgur.com/Qyj2gPJ.gif)
 
-Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event, we are going to use the "_utilities.glsl_" and "_emission.glsl_" modules, and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
+Great! Now lets work with the emission event. This event operates in a very similar way as the update event, but its commonly used to initialize particle data values. For this event, we are going to use the "_utilities.glsl_" and "_emission.glsl_" [modules](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules), and the default emission template file. Basically, the "_emissionMain.glsl_" template just checks if it is possible to create another particle, calling the `emission` function if that is indeed the case.
 
 ```xml
 <emission>
@@ -73,7 +73,7 @@ Great! Now lets work with the emission event. This event operates in a very simi
 </emission>
 ```
 
-You can also see we also used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "_emissionMain.glsl_" requirement that you must define everytime you use this template.
+You can also see we used an override on the emissionAttempts atomic, but don't mind it too much right now. Just know its an "_emissionMain.glsl_" requirement that you must define everytime you use this template.
 
 On the `emission` function we create green particles that live for 5 seconds and have their positions stacked along the y axis:
 
@@ -85,9 +85,10 @@ void emission()
     @colors[gid] = vec4(0.1,0.9,0.1,1);
 }
 ```
-**TODO: result image**
 
-Nice. Finally, we apply some changes on the `emission` and `update` functions to make use of the functionality in the modules we just referenced on the emission tag.
+![](http://i.imgur.com/qnVpCqK.gif)
+
+Nice. Finally, we apply some changes on the `emission` and `update` functions to make use of the functionality in the [modules](https://github.com/tiagoddinis/GParticles/wiki/Extensibility#modules) we just referenced on the emission tag.
 
 ```c++
 // emission.glsl
@@ -106,6 +107,7 @@ void update()
     @positions[gid].xyz += @velocities[gid].xyz * @deltaTime;
 }
 ```
+
 **TODO: result gif**
 
 Oh, snap! If it ain't our [Tutorial 1](https://github.com/tiagoddinis/ParticleSystem/wiki/Tutorial-1:-Our-first-particle-system) particle system! So now you know the prefabs we got rid off in the beginning were hiding this very same functionality. Good. We are ready for [Tutorial 3](), where we explore how to render particles in ways different than boring points.
