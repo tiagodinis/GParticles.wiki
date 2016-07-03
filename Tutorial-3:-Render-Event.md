@@ -1,6 +1,6 @@
 This tutorial will cover how we can draw our particles in different ways with the render event.
 
-As always, we make a copy of the previous [tutorial](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update) folder, changing every name reference to "_Tutorial_3_". Opening "_Tutorial_3.xml_", we expand the [render](https://github.com/tiagoddinis/GParticles/wiki/render-tag) tag, remove its [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute) and add our file tags. Here, however, GParticles requires we use specific tags for the file type we are referencing, instead of simply using [file](https://github.com/tiagoddinis/GParticles/wiki/file-tag) like before. We'll keep writing small functions most of the time, but, on the render event, these functions will belong to a vertex, geometry or fragment shader, having an impact on certain aspects, such as variable names. If you have no idea what shaders are and how they are used in the OpenGL pipeline, consider checking one of the following resources before continuing this tutorial:
+As always, we make a copy of the previous [tutorial](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-2:-Emission-and-Update) folder, changing every name reference to "_Tutorial_3_". Opening "_Tutorial_3.xml_", we expand the [render](https://github.com/tiagoddinis/GParticles/wiki/render-tag) tag, remove its [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute) and add our file ta´gs. Here, however, GParticles requires we use specific tags for the file type we are referencing, instead of simply using [file](https://github.com/tiagoddinis/GParticles/wiki/file-tag) like before. We'll keep writing small functions most of the time, but, on the render event, these functions will belong to a vertex, geometry or fragment shader, having an impact on certain aspects, such as variable names. If you have no idea what shaders are and how they are used in the OpenGL pipeline, consider checking one of the following resources before continuing this tutorial:
 * [lighthouse3D - OpenGL pipeline and shader tutorials](http://www.lighthouse3d.com/tutorials/glsl-tutorial/)
 * [Learn OpenGL - Getting Started tutorials](http://learnopengl.com/#!Getting-started/Hello-Triangle)
 
@@ -131,7 +131,7 @@ void main()
 }
 ```
 
-![](http://i.imgur.com/UShhosx.gif)
+![](http://i.imgur.com/VmE3KyW.gif)
 
 Et voilàt, a billboard particle system. If you've been keeping up to this point, congratulations! With a bit of creativity, you are now able to design a lot of different particle systems. It ain't all over though, see the next [tutorial](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-4:-Collisions) to learn how you can make particles interact with the world!
 
