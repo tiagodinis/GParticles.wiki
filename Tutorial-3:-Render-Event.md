@@ -9,7 +9,7 @@ Aight. Since we'll need a vertex and fragment shader, we add the [vertfile](http
 ```xml
 <render>
 	<vertfile path="projects/Tutorial_3/point.vert" />
-	<fragfile path="projects/Tutorial_3/colorFrag.frag"/>
+	<fragfile path="projects/Tutorial_3/color.frag"/>
 </render>
 ```
 
@@ -33,7 +33,7 @@ void main()
 }
 ```
 
-**TODO: result gif**
+![](http://i.imgur.com/JTgrsMX.gif)
 
 So far, we just defined the functionality hidden by the [prefab attribute](https://github.com/tiagoddinis/GParticles/wiki/The-prefab-attribute), so there's nothing particularly amazing going on if we run the project. And so, it is time for another tag to make its debut.
 
@@ -46,7 +46,7 @@ We'll start with the "model" rendertype and draw our particles as spheres.
 	<rendertype type="model" path="assets/models/sphere/sphere.obj"/>
 
 	<vertfile path="projects/Tutorial_3/model.vert" />
-	<fragfile path="projects/Tutorial_3/colorRender.frag" />
+	<fragfile path="projects/Tutorial_3/color.frag" />
 </render>
 ```
 
@@ -66,7 +66,7 @@ Let's also change the maxParticles uniform override to 2, so we can see what's g
 ```xml
 <override type="uniform" name="maxParticles" value=2 />
 ```
-**TODO: result gif**
+![](http://tiagodinis.imgur.com/all/)
 
 What a sight.
 
@@ -131,7 +131,7 @@ void main()
 }
 ```
 
-**TODO: result gif**
+![](http://i.imgur.com/UShhosx.gif)
 
 Et voilàt, a billboard particle system. If you've been keeping up to this point, congratulations! With a bit of creativity, you are now able to design a lot of different particle systems. It ain't all over though, see the next [tutorial](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-4:-Collisions) to learn how you can make particles interact with the world!
 
