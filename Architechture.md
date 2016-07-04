@@ -21,6 +21,6 @@ The shader programs hold the handle of their program object, name references to 
 
 After the project definition file data has been parsed by the GP_Loader, the `GPARTICLES` singleton `processParticles` function can be called. This function will perform an iteration on every particle system, executing their shader programs in sequence. This function can receive model, view and projection matrices as parameters to be passed along to the shaders, and they all default to identity matrices if none is provided.
 
-**TODO: image**
+![](http://i.imgur.com/o6IRqA3.png)
 
 When its time for the execution of a particle system program object, the corresponding shader program installs it, binds the required resources using the `GPDATA` singleton and calls the shader executing function.
