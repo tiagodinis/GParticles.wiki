@@ -47,7 +47,7 @@ Because working with events is a bit out of scope for this tutorial, we'll just 
         </events>
 ```
 
-All that is left for us to do now is setting the GParticles output window dimensions (through the GPDATA singleton) and loading our project particle systems into the GPARTICLES singleton. Then, to perform one iteration of particle data processing, we call the `processParticles` function in our application main loop, passing in a view matrix if we wish to navigate the 3D scene.
+All that is left for us to do now is setting the GParticles output window dimensions (through the GPDATA singleton) and loading our project particle systems into the GPARTICLES singleton. Then, to perform one iteration of particle data processing, we call the `processParticles` function in our application main loop, passing in the matrices we find necessary for the scene (in our case, the projection and view matrix).
 
 ```c++
 GPDATA.setWindowDimensions(1024, 576);
@@ -56,11 +56,14 @@ GPARTICLES.loadProject("projects/Tutorial_1/Tutorial_1.xml");
 
 while(!quit)
 {
-    ...
+	...
 
-    GPARTICLES.processParticles(myCamera.getViewMatrix());
+	float windowRatio = GPDATA.getWindowWidth() / GPDATA.getWindowHeight();
+	glm::mat4 projection = glm::perspective(45.0f, windowRatio, 0.1f, 100.0f);
 
-    ...
+	GPARTICLES.processParticles(glm::mat4(), c.getViewMatrix(), projection);
+
+	...
 }
 ```
 
