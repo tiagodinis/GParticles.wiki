@@ -51,7 +51,7 @@ void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance
 
 We just set our particle position to the point of collision and change their velocity vector so they appear to bounce from the floor surface, now with only 85% of its former intensity. Also, note that `reflect` is not a function from a GParticle file, but from the glsl language. We should run the project and see what we've got.
 
-**TODO: result gif**
+![](http://i.imgur.com/I2aJcP7.gif)
 
 Now, this is all really nice, but you'd be fooling yourself if you thought colliders can only be used to simulate physical collisions. We can use them as triggers or effect volumes, for example, setting in motion certain processing operations while particles remain inside the collider volume. We'll explore this by adding a new [static](https://github.com/tiagoddinis/GParticles/wiki/static-tag) sphere collider and have particles change color while inside it.
 
