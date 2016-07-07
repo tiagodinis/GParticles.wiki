@@ -83,8 +83,8 @@ void planeCollision(vec4 plane, vec3 collisionPoint, vec3 normal, float distance
     ...
 }
 ```
-**TODO: result gif**
-![](http://i.imgur.com/ge4EfTX.gif)
+
+![](http://i.imgur.com/WFR8r8I.gif)
 
 Awesome! This concludes the tutorial series and it's now up to you to come up with interesting effects using GParticles. Stay tuned, however, as more stuff is coming out soon!
 
