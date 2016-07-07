@@ -69,7 +69,7 @@ while(!quit)
 
 Running the project we should be able to see something like this:
 
-![](http://i.imgur.com/b6CUAC0.gif)
+![](http://i.imgur.com/Sg7sA90.gif)
 
 There you go, [easy](https://www.youtube.com/watch?v=dQiZ-ElseyM&feature=youtu.be&t=2m02s) like Sunday morning.
 If, however, you were unable to get the same result, be sure to take a look at the final xml file [here](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-1-Final-XML-File).
