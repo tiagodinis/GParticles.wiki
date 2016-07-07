@@ -131,7 +131,7 @@ void main()
 }
 ```
 
-![](http://i.imgur.com/VmE3KyW.gif)
+![](http://gph.is/29ve6os)
 
 Et voilàt, a billboard particle system. If you've been keeping up to this point, congratulations! With a bit of creativity, you are now able to design a lot of different particle systems. It ain't all over though, see the next [tutorial](https://github.com/tiagoddinis/GParticles/wiki/Tutorial-4:-Collisions) to learn how you can make particles interact with the world!
 
